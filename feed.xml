@@ -1,4 +1,362 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://neurovium.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://neurovium.github.io/" rel="alternate" type="text/html" /><updated>2026-11-11T21:03:49+00:00</updated><id>https://neurovium.github.io/feed.xml</id><title type="html">Nima Dehghani</title><subtitle>Neuroscience researcher at MIT — NeuroPhysics, NeuroComputation, NeuroDynamics</subtitle><author><name>Nima Dehghani</name></author><entry><title type="html">What the resolution of a neuron model does to the computation</title><link href="https://neurovium.github.io/posts/pblog-CoastOfNeuron/" rel="alternate" type="text/html" title="What the resolution of a neuron model does to the computation" /><published>2026-10-14T00:00:00+00:00</published><updated>2026-10-14T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-CoastOfNeuron</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-CoastOfNeuron/"><![CDATA[<p><em>Companion post to:</em><br />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://neurovium.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://neurovium.github.io/" rel="alternate" type="text/html" /><updated>2026-12-13T18:11:41+00:00</updated><id>https://neurovium.github.io/feed.xml</id><title type="html">Nima Dehghani</title><subtitle>Neuroscience researcher at MIT — NeuroPhysics, NeuroComputation, NeuroDynamics</subtitle><author><name>Nima Dehghani</name></author><entry><title type="html">The Middle Way: When Bioelectric Patterns Become a Computational Layer</title><link href="https://neurovium.github.io/posts/pblog-MiddleWay-Vmem/" rel="alternate" type="text/html" title="The Middle Way: When Bioelectric Patterns Become a Computational Layer" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-MiddleWayVmem</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-MiddleWay-Vmem/"><![CDATA[<p><em>Companion post to:</em><br />
+<strong>The Middle Way in Cellular Information Processing: Bioelectric Patterns as a Mesoscopic Computational Layer</strong><br />
+Nima Dehghani
+<em>Preprint</em> 
+DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.20944/preprints202612.1363.v1</code></p>
+
+<div class="citeblock">
+  <div class="citeblock__head">
+    <span class="citeblock__label">Cite this post</span>
+    <button type="button" class="citeblock__copy" data-cite-copy="">Copy</button>
+  </div>
+  <pre><code>@misc{dehghani2026BioelectricCompute,
+  author       = {Nima Dehghani},
+  title        = {{The Middle Way: When Bioelectric Patterns Become a Computational Layer}},
+  year         = {2026},
+  howpublished = {\url{https://neurovium.science/posts/pblog-MiddleWay-Vmem/}},
+  note         = {Companion post to: The Middle Way in Cellular Information Processing: Bioelectric Patterns as a Mesoscopic Computational Layer (2026). doi:10.20944/preprints202612.1363.v1}
+}</code></pre>
+</div>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Part I · the theory</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=Lp3kOxWNBPA" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=Lp3kOxWNBPA" data-video="Lp3kOxWNBPA" data-title="Part I, Theory: When Does a Bioelectric Pattern Compute? | The Middle Way" aria-label="Play video: Part I, Theory: When Does a Bioelectric Pattern Compute? | The Middle Way">
+    <img class="video__poster" src="https://i.ytimg.com/vi/Lp3kOxWNBPA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Lp3kOxWNBPA/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">Part I, the theory: why a voltage pattern that merely mirrors its ion channels is not yet a computer, and the three conditions (conductance degeneracy, local bistability, pinned domain walls) under which it closes into a computational layer of its own.</figcaption>
+</figure>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Part II · the model</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=PXl35_OhH_A" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=PXl35_OhH_A" data-video="PXl35_OhH_A" data-title="Part II, Model: When Does a Bioelectric Pattern Compute? | The Middle Way" aria-label="Play video: Part II, Model: When Does a Bioelectric Pattern Compute? | The Middle Way">
+    <img class="video__poster" src="https://i.ytimg.com/vi/PXl35_OhH_A/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PXl35_OhH_A/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">Part II, the model: a minimal lattice of coupled non-excitable cells shows where that layer holds and where it breaks, from the saddle-node that makes memory all-or-none, to the gap junctions that pin it, to the channel noise that wears it away.</figcaption>
+</figure>
+
+<nav class="toc" aria-label="Contents">
+  <div class="toc__kicker">Contents</div>
+
+<ul id="markdown-toc">
+  <li><a href="#how-this-paper-came-to-be-boredom-rebellion-and-the-useful-fringe" id="markdown-toc-how-this-paper-came-to-be-boredom-rebellion-and-the-useful-fringe">How this paper came to be: boredom, rebellion, and the useful fringe</a></li>
+  <li><a href="#the-technical-question" id="markdown-toc-the-technical-question">The technical question</a></li>
+  <li><a href="#a-protectorate-not-just-a-coarse-graining" id="markdown-toc-a-protectorate-not-just-a-coarse-graining">A protectorate, not just a coarse-graining</a></li>
+  <li><a href="#robustness-is-not-yet-computation" id="markdown-toc-robustness-is-not-yet-computation">Robustness is not yet computation</a></li>
+  <li><a href="#why-a-minimal-model-was-necessary" id="markdown-toc-why-a-minimal-model-was-necessary">Why a minimal model was necessary</a></li>
+  <li><a href="#where-the-middle-way-breaks" id="markdown-toc-where-the-middle-way-breaks">Where the middle way breaks</a></li>
+  <li><a href="#the-field-is-not-another-substance" id="markdown-toc-the-field-is-not-another-substance">The field is not another substance</a></li>
+  <li><a href="#the-wavewalker-analogy-and-where-it-breaks" id="markdown-toc-the-wavewalker-analogy-and-where-it-breaks">The wave–walker analogy, and where it breaks</a></li>
+  <li><a href="#why-this-matters-for-theoretical-biophysics" id="markdown-toc-why-this-matters-for-theoretical-biophysics">Why this matters for theoretical biophysics</a></li>
+  <li><a href="#why-this-matters-for-neuroscience" id="markdown-toc-why-this-matters-for-neuroscience">Why this matters for neuroscience</a></li>
+  <li><a href="#a-bioai-lesson-do-not-copy-the-substrate-copy-the-organization" id="markdown-toc-a-bioai-lesson-do-not-copy-the-substrate-copy-the-organization">A BioAI lesson: do not copy the substrate; copy the organization</a></li>
+  <li><a href="#the-experimentally-useful-part" id="markdown-toc-the-experimentally-useful-part">The experimentally useful part</a></li>
+  <li><a href="#the-middle-way" id="markdown-toc-the-middle-way">The middle way</a></li>
+</ul>
+
+</nav>
+
+<hr />
+
+<p><em>How can a tissue-level voltage pattern become more than a coarse-grained summary of ion channels? The paper identifies three distinct requirements—conductance degeneracy, local bistability, and spatial pinning—and asks when their conjunction produces a protected, internally operation-selecting bioelectric memory. The answer turns out to depend as much on where the pattern fails as on where it persists.</em></p>
+
+<h2 id="how-this-paper-came-to-be-boredom-rebellion-and-the-useful-fringe">How this paper came to be: boredom, rebellion, and the useful fringe</h2>
+
+<p>Circa 2019. I was bored. I was <strong>goddamn bored out of my mind</strong>.</p>
+
+<p>A few years earlier I had declined a research faculty offer at the MGH data center and joined MIT Physics as a senior postdoc because I wanted to work on the physics of mind. My PhD had been on the <a href="https://theses.hal.science/tel-00728697/"><em>Electromagnetic signature of cortical dynamics during wakefulness and sleep</em></a>, and the original conversations around the MIT position were exactly the kind of thing I wanted to think about: state-dependent computation, how the same physical network changes what it computes across wakefulness, sleep, and other dynamical regimes.</p>
+
+<p>And then, somehow, I found myself being asked to use deep learning to classify those states.</p>
+
+<p>There was nothing intrinsically wrong with the technical problem. It was simply almost the exact problem I had tried to avoid by moving. I had declined the earlier position because I did not want my technical abilities redirected toward whatever application happened to be institutionally fashionable. Now I had landed in a version of the same situation, except with an additional layer of irony: I was being asked to use one black box to understand a much larger black box.</p>
+
+<p>It felt like an Escher staircase crossed with <em>Groundhog Day</em>.</p>
+
+<p>I could not take spending my time doing what, to me, felt like a monkey punching a keyboard and calling the resulting classifier an explanation. I wanted mechanism. I wanted dynamics. I wanted physics.</p>
+
+<p>So I did the thing I know how to do best: <strong>I rebelled and followed my own nose.</strong></p>
+
+<p>That nose took me back to problems I had already been circling for years: <a href="https://arxiv.org/abs/2306.11965v4">excitation and inhibition</a>; <a href="https://doi.org/10.1162/neco_a_01197">what circuit structure can and cannot tell us about function in highly recurrent and modulatory systems</a>; and the question of <a href="https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2018.00030/full">effective causal scales in excitable membranes</a>. Even when we eventually did use an <a href="https://link.aps.org/doi/10.1103/PhysRevE.99.032408">Ising model</a>, I wanted the variables to mean something physically recognizable—excitatory versus inhibitory organization—not merely to serve as another statistical representation.</p>
+
+<p>That trajectory eventually led to a genuinely fun experimental project with multielectrode arrays and neural cultures. The plan was to manipulate excitation and inhibition and ask how changes in wiring altered collective dynamics. But there was a practical mismatch. What I wanted required a great deal of experimental tinkering—building, perturbing, rewiring, trying strange interventions simply to see what the system would do. Our experimental collaborators were clinicians, not inveterate tinkerers, and their natural questions leaned more toward correlational studies of perturbations and knockouts. Those were perfectly legitimate questions. They just were not the questions keeping me awake.</p>
+
+<p>So I was bored again.</p>
+
+<p>Fortunately, boredom is an underrated scientific instrument.</p>
+
+<p>At the time I used to hang out with a group of very smart postdocs from physics of life and computer science. One evening we were at the Miracle of Science pub in Cambridge, enjoying a pint, when one of them told me that he had just returned from NeurIPS and had seen a talk by a <strong>madman of biology</strong>. The talk, he said, had immediately made him think of me: since I was also a madman, apparently the two madmen should meet.</p>
+
+<p>I considered this an excellent recommendation.</p>
+
+<p>I found <a href="https://youtu.be/Hpw31YTq_yI?si=tWNFebfRKcuHL9VY">the talk</a>. It was Michael Levin talking about bioelectricity, morphogenesis, and the strange fact that cells and tissues appear to store and manipulate pattern-level information in ways that sit awkwardly between molecular biology and the usual language of computation. I was hooked almost immediately.</p>
+
+<p>I asked a couple of people I knew at the Broad Institute what they thought. Their response was, roughly, <em>those are fringe ideas</em>.</p>
+
+<p>That more or less sealed it for me.</p>
+
+<p>There is a peculiar safety in working on a problem once everybody agrees it is important. The literature is established, the vocabulary is standardized, the grant panels know which boxes to tick, and everyone can recognize success. But if a genuinely new direction is going to appear, there is a period in which it necessarily looks wrong, eccentric, or simply outside the common zone. “Fringe” is certainly not a guarantee of profundity—most fringe ideas are probably just wrong—but consensus is not a guarantee of importance either.</p>
+
+<p>So I wrote to Mike.</p>
+
+<p>We hit it off almost immediately. I moved to the Allen Discovery Center and, for a while, did something close to intellectual immersion therapy. I read more than six hundred papers—literally—across systems biology, gene regulation, molecular dynamics, bioelectricity, regeneration, developmental biology, and every neighboring subject I thought might matter. I started designing projects, some sensible and some delightfully unhinged. At one point I was writing a grant proposal to measure information transfer through ion channels while simultaneously measuring the energetic cost with calorimetry. I wanted to know whether one could put bits and joules on the same experimental table rather than merely talking metaphorically about biological information processing.</p>
+
+<p>Then the unanticipated happened: the pandemic arrived. Every major organization suddenly started counting pennies. Our mothership, the Allen Foundation, had long been planning to launch a new research division, Allen Neural Dynamics (led by Karel Svoboda), and decided to trim its satellite centers: the Allen Discovery Center at Stanford (led by Markus Covert, who was doing amazing work on whole-cell computational models) and the one where I was.</p>
+
+<p>As a tribute to Paul Allen’s generosity, Mike quite rightfully made arrangements to retain the Allen Discovery Center name. So the center effectively ceased to exist in its original form, even if the name lived on, and I found myself hanging in midair.</p>
+
+<p>So I did what any completely sane person would do under those circumstances: I started writing a book on physical computation.</p>
+
+<p>Not the NeuroAI book I am working on now—an earlier project driven by a more basic question: <strong>what does it actually mean for a physical system to compute?</strong> I spent a great deal of time reading Denis Noble and George Ellis, and then had long conversations with both of them about causation, biological organization, constraints, and the relationship between levels of description. At the same time I was reading my way back through Anderson, Laughlin, statistical physics, excitable systems, information theory, and the foundations of physical computation.</p>
+
+<p>Somewhere in that pile of apparently separate obsessions, the pieces clicked together.</p>
+
+<p>The bioelectric field was not interesting merely because it could carry information. Lots of physical fields carry information. Nor was feedback enough; physics is full of feedback. The real question was whether one could identify a mesoscopic state that was <strong>protected against microscopic variation</strong> and, at the same time, participated in selecting the operations of the microscopic machinery that realized it.</p>
+
+<p>That immediately connected several threads that had previously lived in different parts of my work. Conductance degeneracy became a concrete form of multiple realizability. Bistability supplied a discrete state space rather than a continuously modulated one. Gap-junction dynamics turned the problem into a genuinely collective one by determining whether heterogeneous states could persist as a tissue-level object. Computational closure supplied the organizational criterion tying the levels together.</p>
+
+<p>Once those pieces were put next to one another, this paper became almost inevitable.</p>
+
+<p>The broader physical-computation trajectory of my work has continued to mature along several fronts—recurrent circuits, excitable media, cellular information processing, physical reservoirs, and the relation between structure and function. This paper is one branch of that trajectory: an attempt to make precise something that had been nagging at me since the first time I heard those bioelectricity talks. If a tissue-level state really matters, <strong>what exactly earns it the right to be treated as a level of computation rather than as convenient molecular shorthand?</strong></p>
+
+<p>That is the question the paper eventually became capable of asking cleanly.</p>
+
+<p>There is also a more personal lesson in the path that led to it.</p>
+
+<p><strong>Never underestimate the scientific value of being bored.</strong> Boredom is sometimes the nervous system telling you that you are solving the wrong problem. And never underestimate the value of being willing to walk outside the common zone. Most departures from consensus will lead nowhere. But you cannot discover a new road while insisting on remaining in traffic.</p>
+
+<h2 id="the-technical-question">The technical question</h2>
+
+<p>Cells are made of molecules, and tissues are made of cells, but it does not follow that the most useful laws of a living system must live at either of those scales.</p>
+
+<p>That is the starting point of this paper.</p>
+
+<p>Theoretical physics has dealt with this problem for a long time. Laughlin and Pines used the phrase <strong>“the middle way”</strong> for the regime in which collective organization produces degrees of freedom and effective laws that are neither simply microscopic bookkeeping nor yet macroscopic continuum description. Anderson’s <em>More Is Different</em> made the complementary point: adding components can change not only the size of a system, but the kind of explanation that becomes appropriate.</p>
+
+<p>Biology is full of candidate middle scales. The one considered here is the resting-potential landscape of electrically coupled, non-excitable cells.</p>
+
+<p>Most cells in a metazoan body do not spike. They nevertheless maintain membrane potentials through ion channels, pumps, and transporters. When cells are coupled through gap junctions, these local voltages can form spatially structured bioelectric patterns. Developmental and regenerative experiments have shown that such patterns can carry instructive information: perturbing them can redirect polarity, alter regenerative outcomes, induce ectopic structures, or change tumor-like phenotypes.</p>
+
+<p>The central question is therefore not whether bioelectricity matters. It is:</p>
+
+<blockquote>
+  <p><strong>When does a bioelectric pattern become a legitimate level of computation in its own right?</strong></p>
+</blockquote>
+
+<p>To answer that, the paper distinguishes three things that are easily conflated: <strong>having memory</strong>, <strong>realizing a well-defined abstract transition</strong>, and <strong>selecting the physical operation that realizes that transition from within the system itself</strong>. A persistent voltage pattern does not automatically satisfy the third requirement. Neither does a feedback loop. The challenge is to show what turns an intermediate-scale description into an <em>operationally closed</em> one.</p>
+
+<h2 id="a-protectorate-not-just-a-coarse-graining">A protectorate, not just a coarse-graining</h2>
+
+<p>A coarse-grained variable is easy to invent. One can average microscopic variables, assign a collective coordinate, and write an effective equation for it. But that does not automatically make the new variable autonomous. For the middle scale to matter, some microscopic distinctions must genuinely stop mattering.</p>
+
+<p>This is where <strong>conductance degeneracy</strong> enters.</p>
+
+<p>A cell’s membrane potential is not determined by one privileged ion channel. It is produced by an ensemble of conductances whose contributions can compensate for one another. Studies of neuronal conductance regulation demonstrate that very different combinations of conductances can generate closely matched physiological behavior. The paper proposes that an analogous geometry governs resting-potential regulation in non-excitable cells; that extension is a <strong>testable hypothesis</strong>, not an already established experimental fact.</p>
+
+<p>Let $m\in\mathcal M$ denote a microscopic conductance configuration and $y\in\mathcal Y$ its voltage readout. The central map is</p>
+
+\[R:\mathcal M\rightarrow\mathcal Y,\qquad y=R(m).\]
+
+<p>What matters is that $R$ is <strong>many-to-one</strong>. Different channel configurations $m,\,m^{\prime},\,m^{\prime\prime}$ can lie on the same level set $R^{-1}(y)$: different molecular realizations, the same voltage. Channel expression can fluctuate, proteins can turn over, and conductances can compensate while the variable we care about stays put.</p>
+
+<p>The paper now makes this multiple-realizability claim precise. On <em>sets</em> of states, abstraction takes conductance configurations to their voltage readouts, $\alpha(U)=R(U)$, while concretization returns all configurations compatible with a voltage set, $\gamma(S)=R^{-1}(S)$. They form an adjoint pair:</p>
+
+\[\alpha(U)\subseteq S\quad\Longleftrightarrow\quad U\subseteq\gamma(S).\]
+
+<p>The mathematical language says something biologically straightforward: <strong>a physiological state corresponds to a whole family of molecular ways of realizing it</strong>. That is the sense in which the voltage layer can be a <em>protectorate</em>, rather than merely an average.</p>
+
+<p>There is an important qualification. The different configurations need not relax at identical rates. What must remain insensitive to their microscopic differences is the <strong>basin the system reaches and hence the operation it selects</strong>. And the protection has a boundary: moving along a level set is not the same as changing the shape of the current–voltage relation so severely that a stable basin disappears. That distinction becomes measurable in the model.</p>
+
+<p>This also clarifies “top-down causation.” There is no additional force emanating from a voltage field. All causal transactions remain local and biophysical. The claim concerns <strong>counterfactual invariance</strong>: different microscopic interventions can preserve a voltage state and its consequences, while an intervention that changes the voltage state can change what the system does next. The intermediate variable earns explanatory standing because its dependences are stable across multiple microscopic realizations.</p>
+
+<h2 id="robustness-is-not-yet-computation">Robustness is not yet computation</h2>
+
+<p>But a protectorate alone is not enough. A protected voltage can remain biologically meaningful without being computationally autonomous. Likewise, a system can have memory and feedback while its parameters are merely modulated continuously by its state.</p>
+
+<p>The stronger requirement is <strong>operational closure</strong>: the system’s own readout must select among physically distinct operations, rather than having that choice imposed by an external controller.</p>
+
+<p>In the bioelectric case, the two coarse-grainings have different origins. First, conductance degeneracy maps microscopic configurations to voltage. Second, <strong>bistability</strong> sorts voltage into attracting basins, here hyperpolarized ($H$) and depolarized ($D$). The basin label selects an operation:</p>
+
+\[\mathcal M\xrightarrow{R}\mathcal Y\xrightarrow{q}\lbrace H,D\rbrace\xrightarrow{c}\mathcal O=\lbrace F_H,F_D\rbrace.\]
+
+<p>Thus $\Pi=q\circ R$ is the abstraction to a basin label, while $C=c\circ q$ is the map from voltage to an operation. They should not be confused. The self-selected microscopic update is</p>
+
+\[m_{n+1}=F_{C(R(m_n))}(m_n).\]
+
+<p>The notation matters less than the separation of jobs. <strong>Degeneracy makes the readout robust; bistability makes the selection discrete.</strong> Within a basin, the chosen operation stays the same even if voltage fluctuates. Across the basin boundary, it changes qualitatively. A smoothly voltage-dependent rate is modulation, not this kind of selection.</p>
+
+<p>At the tissue scale there is one more step. The abstract object is not one cell’s label but a spatial pattern $\sigma\in\lbrace H,D\rbrace^{N}$. If $\Phi$ denotes the physical update of the coupled tissue and $G$ its effective pattern-level transition, the requirement is that the coarse-graining preserve the transition:</p>
+
+\[\Pi\circ\Phi=G\circ\Pi.\]
+
+<p>For a <em>retained</em> nonuniform domain, $G$ is the identity: the microscopic conductances continue to evolve, yet the pattern is preserved. Local bistability alone cannot guarantee this, because a domain wall can still move or disappear. The third requirement—<strong>spatial coexistence through wall pinning</strong>—makes the tissue-level transition possible.</p>
+
+<p>One subtlety is worth keeping explicit. In the model, the domain is <strong>written by an external stimulus</strong>. What is autonomous is its <strong>maintenance after the stimulus has been removed</strong>, with the available conductance-update regimes selected internally. Closure is a criterion for autonomy, not a claim that the tissue autonomously writes arbitrary patterns or performs an especially rich computation.</p>
+
+<h2 id="why-a-minimal-model-was-necessary">Why a minimal model was necessary</h2>
+
+<p>The paper then asks whether these distinctions survive contact with dynamics. The coupled-lattice model is deliberately small: membrane voltage, calcium, slowly adapting potassium and chloride conductances, and gap-junction currents between neighboring cells. It is <strong>not a fit to a particular organism</strong>. It is a way of asking which ingredients actually carry the argument.</p>
+
+<p>Both versions of the model contain feedback. Both have slow variables. The decisive comparison changes <strong>one parameter</strong>, the non-inactivating potassium background conductance, while leaving everything else fixed.</p>
+
+<p>With the conventional outward potassium leak, the local steady-state current has one stable zero. An imposed spatial pattern appears while the stimulus is on, but after removal the lattice returns to its single resting state. More feedback cannot fix the absence of a second destination.</p>
+
+<p>Reducing the leak opens a <strong>saddle-node bifurcation</strong>. The local cell now has stable hyperpolarized and depolarized states (roughly (-75) and (-27) mV), separated by a saddle. The very same writing protocol leaves a persistent, approximately <strong>48 mV</strong> domain contrast after the external drive is removed. The writing threshold is all-or-none, not a graded residue of the stimulus. The biologically relevant prediction is a <em>phase boundary</em> jointly set by the outward leak and the available depolarizing conductance—not a magic universal value for a particular channel. In particular, the model’s non-inactivating outward leak is most naturally K2P-like; it should not be identified uncritically with rectifying Kir currents.</p>
+
+<p>But bistable cells do not automatically make a stable <em>tissue</em>. At a domain boundary, coupling can drive one state into the other until the pattern vanishes. The model therefore compares constant gap-junction coupling with <strong>voltage-dependent junctions</strong>, which weaken across large transjunctional voltage differences. Local bistability is identical in the two cases. At the model’s operating coupling, constant junctions erase the domain while voltage-dependent junctions preserve it. Across coupling strengths, voltage dependence makes the retention window roughly <strong>seven times wider</strong>.</p>
+
+<p>The conclusion is more precise than “nonlinearity creates memory.” The three conditions solve different problems:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Structural condition</th>
+      <th style="text-align: left">What it contributes</th>
+      <th style="text-align: left">What fails without it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Conductance degeneracy</strong></td>
+      <td style="text-align: left">A voltage readout robust to microscopic variation</td>
+      <td style="text-align: left">The effective state changes with its molecular realization</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Local bistability</strong></td>
+      <td style="text-align: left">Discrete selection between $F_H$ and $F_D$</td>
+      <td style="text-align: left">Feedback remains modulation around one attractor</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Spatial pinning</strong></td>
+      <td style="text-align: left">A persistent nonuniform pattern across coupled cells</td>
+      <td style="text-align: left">Domain walls propagate or collapse, despite local bistability</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="where-the-middle-way-breaks">Where the middle way breaks</h2>
+
+<p>The latest model goes beyond demonstrating a retained pattern. It asks <strong>where the protectorate and its closure cease to work</strong>. Three extensions make the limitations physical rather than rhetorical.</p>
+
+<p><strong>Microscopic heterogeneity.</strong> Give each cell independently varying conductance parameters and the conductances become visibly patchy, while the voltage pattern remains remarkably two-valued. Measured relative to the separation of the two voltage branches, voltage dispersion is about <strong>four to six times smaller</strong> than conductance dispersion. But the protection is not unlimited. Cells pushed across the local saddle-node boundary lose the depolarized branch and become holes in the domain. Static parameter disorder does <strong>not</strong> itself pin domain walls; the voltage-sensitive junctions still do that work.</p>
+
+<p><strong>Finite junctional kinetics.</strong> An instantaneous voltage-dependent junction is an idealization. Real connexin gates take time to close. In the model, a domain can be written even with a slow gate, but it survives only if the wall junctions close before open coupling homogenizes the lattice. At the chosen operating point, the critical gating time lies between <strong>2.5 and 3 seconds</strong>, roughly twice the homogenization half-time. Stronger coupling makes that deadline tighter. This is a particularly clean distinction between <em>writing</em> and <em>retention</em>.</p>
+
+<p><strong>Stochastic channel gating.</strong> Finite numbers of open channels produce fluctuating conductances, and a written domain no longer has an infinite lifetime. Fast fluctuations are partially filtered by the slower conductance-adaptation variables. Yet the tissue can fail <strong>earlier than an isolated cell</strong>: a fluctuation at the domain wall can depin it, and the depolarized band is eaten from the edges inward. The channel-number threshold for this failure depends on coupling strength; the strongly coupled part of the deterministic retention window is also the part more vulnerable to noise.</p>
+
+<p>The lesson is not that the middle way is fragile everywhere. It is that <strong>its boundaries are specific and measurable</strong>: a cell crosses a bifurcation boundary, a junction closes too late, or a noisy wall depins. These are failures of the <em>organization of the spatial state</em>, not simply a uniform fading of an average signal.</p>
+
+<h2 id="the-field-is-not-another-substance">The field is not another substance</h2>
+
+<p>It is worth emphasizing what this framework does <em>not</em> claim.</p>
+
+<p>The voltage field is not an extra causal substance sitting above the channels. The return paths from voltage to the underlying machinery are familiar ones: electrochemical driving forces, calcium and other second messengers, voltage-sensitive enzymes, gap-junction gating, and longer-timescale changes in channel expression and trafficking. Whether a given non-excitable tissue uses these routes to compensate its conductances and stabilize a target voltage remains a matter for experiment.</p>
+
+<p>Everything remains membrane biophysics.</p>
+
+<p>The novelty lies in the <strong>organization of the causal loop</strong>. Channels generate voltage; the coupled voltage pattern becomes a collective variable; and that variable, through ordinary physical mechanisms, constrains which conductance dynamics are realized next. The claim of relative autonomy is not that microscopic explanation becomes false. It is that <strong>some microscopic differences cease to matter for the pattern-level transition</strong>, while other interventions—especially those crossing a bifurcation or destroying a pinned wall—matter enormously.</p>
+
+<p>That is a middle way, not a second substance.</p>
+
+<h2 id="the-wavewalker-analogy-and-where-it-breaks">The wave–walker analogy, and where it breaks</h2>
+
+<p>There is a useful analogy with walking-droplet systems.</p>
+
+<p>A walker writes into a wave field and is subsequently guided by the field it has created. The field therefore carries memory, and the localized object both writes and reads that memory.</p>
+
+<p>That looks strikingly similar to a cell coupled to a bioelectric field.</p>
+
+<p>But the analogy breaks at the point that matters most for computation.</p>
+
+<p>The walker does not maintain the physical architecture that defines the operations available to it. Those operations are fixed by the experimental apparatus. Reciprocal read–write coupling is present, but the space of possible operations remains externally specified.</p>
+
+<p>A cell is different because its read–write interface is part of a self-maintaining organization. Ion gradients, channels, membrane properties, and coupling mechanisms are continuously maintained and reconfigured by the same system whose state they generate.</p>
+
+<p>That is why the bioelectric state can play the role of an <strong>internal model</strong> in an operational, not symbolic, sense. It integrates the history of interactions at the membrane and constrains what the cellular machinery can do next.</p>
+
+<p>The wave stores a history.</p>
+
+<p>The cell can use a field-stored history to reconfigure the machinery that writes and reads the field.</p>
+
+<p>That is the step from memory to closure.</p>
+
+<h2 id="why-this-matters-for-theoretical-biophysics">Why this matters for theoretical biophysics</h2>
+
+<p>For theoretical physics, the paper is really about the status of effective variables in a biological system with adaptive microscopic constituents.</p>
+
+<p>In equilibrium and near-equilibrium physics, scale separation often tells us when a macroscopic variable is justified. Biology is harder. The microscopic components themselves turn over, compensate, adapt, and change identity over time. One cannot simply assume that a clean coarse-graining exists, or that a persistent collective field is automatically autonomous.</p>
+
+<p>The proposal is operational. Identify a <strong>many-to-one physical readout</strong>, then ask whether its level sets protect the relevant functional state. Identify a <strong>discrete operation-selection map</strong>, rather than merely state-dependent parameter modulation. Finally, test whether the <strong>collective transition is preserved</strong>—in this case, whether a nonuniform voltage pattern survives without continued external drive. Put more compactly: specify $R$, $C$, and $G$, and ask when the physical and effective descriptions commute.</p>
+
+<p>The model also suggests how an effective theory can fail. A bifurcation changes which operations exist; a mobile domain wall destroys the spatial abstract state; delayed coupling and noise bound the timescale on which the effective dynamics remain valid. A protectorate has a domain of validity, not an exemption from physics.</p>
+
+<p>The same logic need not be limited to bioelectricity. Mechanical stress fields, metabolic states, extracellular-matrix organization, or chemical patterns could support analogous intermediate computational layers, <strong>if</strong> they satisfy comparably explicit structural tests.</p>
+
+<h2 id="why-this-matters-for-neuroscience">Why this matters for neuroscience</h2>
+
+<p>Neuroscience already lives comfortably with mesoscopic variables: membrane potential, population modes, oscillations, fields, attractors, manifolds. But it often moves between scales without asking what makes one level explanatorily autonomous from another.</p>
+
+<p>Conductance degeneracy is especially instructive here. Neurons can preserve recognizable dynamical phenotypes despite substantial variability in the channel configurations that realize them. That is already a form of multiple realizability.</p>
+
+<p>The argument in this paper extends the same logic away from spiking neurons and toward non-excitable cellular collectives. The interesting object is no longer only the state of one excitable membrane, but a distributed voltage landscape whose stability depends jointly on cell-autonomous dynamics and intercellular coupling.</p>
+
+<p>In that sense, bioelectric morphogenesis is not alien to theoretical neuroscience. It generalizes several familiar ideas—conductance degeneracy, attractor dynamics, field coupling, state-dependent control—into a regime where the “network” is a tissue and the output is anatomical organization.</p>
+
+<h2 id="a-bioai-lesson-do-not-copy-the-substrate-copy-the-organization">A BioAI lesson: do not copy the substrate; copy the organization</h2>
+
+<p>The connection to bio-inspired AI is not that future AI systems should literally implement ion channels or gap junctions.</p>
+
+<p>The more interesting lesson is architectural.</p>
+
+<p>Most artificial systems separate representation from implementation. A latent state is computed by a fixed substrate, and the substrate then applies a predetermined update rule. Even when the latent state is recurrent, the repertoire of available operations is usually designed externally.</p>
+
+<p>The biological architecture considered here suggests something else.</p>
+
+<p>A useful intermediate state should be <strong>multiply realizable</strong>, so that microscopic components can vary without destroying function. It should be <strong>dynamically consequential</strong>, so that the state selects among different internal operations rather than merely being decoded at the output. And the substrate should be able to <strong>reconfigure itself while preserving the mesoscopic state</strong>.</p>
+
+<p>That points toward AI systems in which robustness does not come from freezing parameters, but from allowing many microscopic realizations of the same functional state; in which internal state changes the rules by which the system updates itself; and in which memory is distributed across a collective field rather than stored in a single privileged register.</p>
+
+<p>This is a different route to biological inspiration. It does not imitate biological parts. It asks which organizational principles let living systems remain functionally stable while their physical realization is continually changing.</p>
+
+<h2 id="the-experimentally-useful-part">The experimentally useful part</h2>
+
+<p>The framework is only interesting if it can be falsified. The current model makes the experiments more specific than simply asking whether a voltage pattern affects anatomy.</p>
+
+<p><strong>First, test the protectorate.</strong> Perturb one conductance in non-excitable tissue and ask whether compensating changes in other conductances preserve $V_{\mathrm{mem}}$ and the same downstream functional state. Then push cells toward the edge of the bistable region. Does the voltage remain stable across microscopic variation until individual cells cross a phase boundary?</p>
+
+<p><strong>Second, find the bifurcation.</strong> Measure or infer the local steady-state current–voltage relation. Does a pattern-competent cell have two stable voltage branches separated by a saddle? Can changing a non-inactivating outward potassium background (K2P-like rather than assuming Kir) eliminate pattern retention at a threshold while leaving feedback intact? The threshold must be studied together with the available depolarizing conductance.</p>
+
+<p><strong>Third, isolate wall pinning.</strong> Change the voltage dependence of gap-junction coupling without eliminating local bistability. Does the tissue lose its <em>spatial</em> memory even though individual cells still have two stable states? Does disorder create holes rather than stabilize interfaces?</p>
+
+<p><strong>Fourth, measure the clock and the noise.</strong> Compare junctional closure time with the time in which open junctions homogenize a domain. Can slowing junctional gating destroy retention while sparing writing? As effective channel number decreases, does the domain lifetime collapse sharply, beginning at its boundaries, with the threshold shifting under stronger coupling?</p>
+
+<p>These outcomes distinguish a locally bistable cell from an autonomous tissue-scale memory. They are predictions of this deliberately minimal <strong>class of models</strong>, not measurements already established in developing tissue. The <a href="https://github.com/neurovium/MiddleWayVmem">model and analysis code</a> are available for testing and extension.</p>
+
+<h2 id="the-middle-way">The middle way</h2>
+
+<p>The picture that emerges is neither strongly reductionist nor mysteriously holistic.</p>
+
+<p>Microscopic ion channels and pumps remain the physical machinery. Tissue anatomy remains the eventual macroscopic outcome. Between them, a collective voltage field can become a stable and operationally meaningful variable—but only under identifiable conditions.</p>
+
+<p><strong>Conductance degeneracy</strong> makes the readout multiply realizable and comparatively insensitive to molecular variation. <strong>Bistability</strong> gives the readout distinct operations to select. <strong>Junctional pinning</strong> preserves a nonuniform pattern on which that selection can depend. The internally selected updates then maintain a domain after the intervention that wrote it has ended. Heterogeneity, slow gates, and finite-channel noise reveal exactly where that effective description stops holding.</p>
+
+<p>The currents are still microscopic.</p>
+
+<p>What is new is the organization they collectively sustain—and the fact that we can now say <strong>what would make that organization fail</strong>.</p>
+
+<p>That is the sense in which the paper takes Anderson’s “more is different” seriously in cell biology, and places the resulting organization in the mesoscopic protectorate that Laughlin and Pines called <strong>the middle way</strong>.</p>
+
+<hr />]]></content><author><name>Nima Dehghani</name></author><category term="Bioelectricity" /><category term="Membrane Potential" /><category term="Gap Junctions" /><category term="Bistability" /><category term="Morphogenesis" /><category term="Computational Closure" /><category term="Physical Computing" /><summary type="html"><![CDATA[Companion post to: The Middle Way in Cellular Information Processing: Bioelectric Patterns as a Mesoscopic Computational Layer Nima Dehghani Preprint DOI: https://doi.org/10.20944/preprints202612.1363.v1]]></summary></entry><entry><title type="html">What the resolution of a neuron model does to the computation</title><link href="https://neurovium.github.io/posts/pblog-CoastOfNeuron/" rel="alternate" type="text/html" title="What the resolution of a neuron model does to the computation" /><published>2026-10-14T00:00:00+00:00</published><updated>2026-10-14T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-CoastOfNeuron</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-CoastOfNeuron/"><![CDATA[<p><em>Companion post to:</em><br />
 <strong>How Long Is the Coast of a Neuron? Resolution-Dependent Interaction Order and Computational Capacity</strong><br />
 Nima Dehghani
 <em>arXiv</em> 
@@ -4445,352 +4803,4 @@ DOI: <a href="https://doi.org/10.1523/ENEURO.0486-24.2025">10.1523/ENEURO.0486-2
   <li>ODIN 2023 videos: <a href="https://www.youtube.com/playlist?list=PLQVnU1OJzOn_mFlUL8aWQym4HfVvhlrGE">YouTube playlist</a></li>
   <li>ODIN 2025 speakers: <a href="https://alleninstitute.org/odin-symposium-2025-speakers/">Allen Institute ODIN Symposium 2025</a></li>
   <li>ODIN 2025 videos: <a href="https://www.youtube.com/playlist?list=PLN-QyZNMh3Pta-ouiPCLQnBAX2P0OrE06">YouTube playlist</a></li>
-</ul>]]></content><author><name>Nima Dehghani</name></author><category term="open-science" /><category term="neurophysiology" /><category term="ODIN" /><category term="DANDI" /><category term="NWB" /><category term="computational-neuroscience" /><category term="neuroinformatics" /><summary type="html"><![CDATA[Companion post to: Open Data In Neurophysiology: Advancements, Solutions &amp; Challenges Colleen J. Gillon, Cody Baker, Ryan Ly, Edoardo Balzani, Bingni W. Brunton, Manuel Schottdorf, Satrajit Ghosh and Nima Dehghani eNeuro 20 November 2025, 12 (11) ENEURO.0486-24.2025 DOI: https://doi.org/10.1523/ENEURO.0486-24.2025]]></summary></entry><entry><title type="html">Symmetry’s Edge in Cortical Dynamics</title><link href="https://neurovium.github.io/posts/pblog-Symmetry-edge-cortex/" rel="alternate" type="text/html" title="Symmetry’s Edge in Cortical Dynamics" /><published>2025-05-27T00:00:00+00:00</published><updated>2025-05-27T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-Symmetry-edge-cortex</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-Symmetry-edge-cortex/"><![CDATA[<p><em>Companion post to:</em><br />
-<strong>Symmetry’s Edge in Cortical Dynamics: Multiscale Dynamics of Ensemble Excitation and Inhibition</strong><br />
-Nima Dehghani
-<em>arXiv</em> . (2025)
-DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550/arXiv.2306.11965</code></p>
-
-<div class="citeblock">
-  <div class="citeblock__head">
-    <span class="citeblock__label">Cite this post</span>
-    <button type="button" class="citeblock__copy" data-cite-copy="">Copy</button>
-  </div>
-  <pre><code>@misc{dehghani2025symmetryEdgeCortex,
-  author       = {Nima Dehghani},
-  title        = {{Symmetry’s Edge in Cortical Dynamics}},
-  year         = {2025},
-  howpublished = {\url{https://neurovium.science/posts/pblog-Symmetry-edge-cortex/}},
-  note         = {Companion post to: Symmetry's Edge in Cortical Dynamics: Multiscale
-                  Dynamics of Ensemble Excitation and Inhibition. arXiv (2025).
-                  arXiv:2306.11965}
-}</code></pre>
-</div>
-
-<figure class="video">
-  <div class="video__head">
-    <span class="video__kicker">Watch · the paper in brief</span>
-    <a class="video__out" href="https://www.youtube.com/watch?v=IwWTvCjV5DA" target="_blank" rel="noopener">YouTube ↗</a>
-  </div>
-  <a class="video__frame" href="https://www.youtube.com/watch?v=IwWTvCjV5DA" data-video="IwWTvCjV5DA" data-title="Symmetry&#39;s Edge: How the Cortex Balances Excitation and Inhibition Across Scales" aria-label="Play video: Symmetry&#39;s Edge: How the Cortex Balances Excitation and Inhibition Across Scales">
-    <img class="video__poster" src="https://i.ytimg.com/vi/IwWTvCjV5DA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/IwWTvCjV5DA/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
-    <span class="video__play" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
-    </span>
-  </a>
-  <figcaption class="video__caption">How the cortex balances excitation and inhibition, from single neurons to ensembles and across scales. A walk through both papers.</figcaption>
-</figure>
-
-<nav class="toc" aria-label="Contents">
-  <div class="toc__kicker">Contents</div>
-
-<ul id="markdown-toc">
-  <li><a href="#symmetrys-edge-in-cortical-dynamics" id="markdown-toc-symmetrys-edge-in-cortical-dynamics">Symmetry’s Edge in Cortical Dynamics</a>    <ul>
-      <li><a href="#multiscale-ensemble-excitationinhibition-balance-renormalization-and-broken-symmetry-in-cortex" id="markdown-toc-multiscale-ensemble-excitationinhibition-balance-renormalization-and-broken-symmetry-in-cortex">Multiscale ensemble excitation/inhibition balance, renormalization, and broken symmetry in cortex</a></li>
-      <li><a href="#from-input-ei-balance-to-ensemble-ei-balance" id="markdown-toc-from-input-ei-balance-to-ensemble-ei-balance">From input E/I balance to ensemble E/I balance</a></li>
-      <li><a href="#why-a-renormalization-mindset" id="markdown-toc-why-a-renormalization-mindset">Why a renormalization mindset?</a></li>
-      <li><a href="#the-empirical-system-multielectrode-recordings-across-cortical-states" id="markdown-toc-the-empirical-system-multielectrode-recordings-across-cortical-states">The empirical system: multielectrode recordings across cortical states</a></li>
-      <li><a href="#scale-invariant-mirroring-of-excitation-and-inhibition" id="markdown-toc-scale-invariant-mirroring-of-excitation-and-inhibition">Scale-invariant mirroring of excitation and inhibition</a></li>
-      <li><a href="#randomization-destroys-the-symmetry" id="markdown-toc-randomization-destroys-the-symmetry">Randomization destroys the symmetry</a></li>
-      <li><a href="#collapse-curves-and-universality" id="markdown-toc-collapse-curves-and-universality">Collapse curves and universality</a></li>
-      <li><a href="#partition-curves-the-cortex-does-not-average-into-homogeneity" id="markdown-toc-partition-curves-the-cortex-does-not-average-into-homogeneity">Partition curves: the cortex does not average into homogeneity</a></li>
-      <li><a href="#state-dependent-symmetry-breaking" id="markdown-toc-state-dependent-symmetry-breaking">State-dependent symmetry breaking</a></li>
-      <li><a href="#beyond-a-single-self-organized-critical-point" id="markdown-toc-beyond-a-single-self-organized-critical-point">Beyond a single self-organized critical point</a></li>
-      <li><a href="#seizure-as-pathological-symmetry-breaking" id="markdown-toc-seizure-as-pathological-symmetry-breaking">Seizure as pathological symmetry breaking</a></li>
-      <li><a href="#the-post-ictal-reset-and-the-balance-homeostat" id="markdown-toc-the-post-ictal-reset-and-the-balance-homeostat">The post-ictal reset and the balance homeostat</a></li>
-      <li><a href="#why-symmetrys-edge" id="markdown-toc-why-symmetrys-edge">Why “symmetry’s edge”?</a></li>
-      <li><a href="#what-this-framework-adds" id="markdown-toc-what-this-framework-adds">What this framework adds</a></li>
-      <li><a href="#limitations-and-next-steps" id="markdown-toc-limitations-and-next-steps">Limitations and next steps</a></li>
-      <li><a href="#toward-a-statistical-physics-of-cortical-state-space" id="markdown-toc-toward-a-statistical-physics-of-cortical-state-space">Toward a statistical physics of cortical state space</a></li>
-    </ul>
-  </li>
-</ul>
-
-</nav>
-
-<hr />
-
-<h1 id="symmetrys-edge-in-cortical-dynamics">Symmetry’s Edge in Cortical Dynamics</h1>
-
-<h2 id="multiscale-ensemble-excitationinhibition-balance-renormalization-and-broken-symmetry-in-cortex">Multiscale ensemble excitation/inhibition balance, renormalization, and broken symmetry in cortex</h2>
-
-<p>Creating a quantitative theory of cortex requires deciding what kind of object the cortex is, mathematically and physically. Is it best described at the level of single neurons, local circuits, cortical columns, fields, waves, or whole-brain states? Are the relevant interactions pairwise, higher-order, mean-field, or mediated by latent collective variables? And what should count as a control parameter for a system that is noisy, dissipative, nonstationary, adaptive, and constantly driven?</p>
-
-<p>These questions are familiar to both theoretical neuroscience and statistical physics. In physics, the search for macroscopic laws often begins by asking which microscopic details can be ignored, which collective variables survive coarse-graining, which symmetries constrain the dynamics, and which broken symmetries reveal the emergence of new states. The goal is not to describe every microscopic degree of freedom. The goal is to identify the right variables: the order parameters and invariances that expose the effective laws of the system.</p>
-
-<p>In this paper, <strong>Symmetry’s Edge in Cortical Dynamics</strong>, I apply this way of thinking to cortical ensemble activity. The central object is not the membrane potential of a single neuron, nor the input balance onto a single cell, but the <strong>population-level balance of ensemble excitation and inhibition</strong>. By aggregating spikes from excitatory and inhibitory neurons, coarse-graining them across time, and comparing their joint dynamics across wakefulness, sleep, and seizure, the paper asks whether ensemble E/I balance behaves like a macroscopic organizing principle of cortex.</p>
-
-<p>The main claim is that cortical activity appears to live near an <strong>edge of symmetry</strong>. Across temporal scales, excitation and inhibition remain tightly balanced in a way that is not explained by simple averaging or matched firing rates. Yet this balance is not rigid. Different vigilance states introduce structured deviations from perfect symmetry, and seizures correspond to pathological departures from the balanced manifold followed by a striking post-ictal return. In this sense, normal cortical function may depend on a dynamic compromise: maintaining a scale-invariant balance while allowing controlled symmetry breaking for computation, state transitions, and recovery.</p>
-
-<hr />
-
-<h2 id="from-input-ei-balance-to-ensemble-ei-balance">From input E/I balance to ensemble E/I balance</h2>
-
-<p>In neuroscience, excitation/inhibition balance usually refers to <strong>input balance</strong>: the matching of excitatory and inhibitory synaptic currents impinging on a single neuron. This concept has been central to understanding stable firing, asynchronous cortical states, spike timing, and the prevention of runaway excitation. It is a local, cellular, and synaptic notion of balance.</p>
-
-<p>The concept in this paper is different. Here the relevant quantity is <strong>ensemble E/I balance</strong>. Instead of asking whether the inputs to one neuron are balanced, we ask whether the collective activity of excitatory and inhibitory populations remains balanced across time and scale.</p>
-
-<p>Let $S_n(t)$ denote the spike train of neuron $n$. For a temporal bin of size $\Delta t$, we define normalized ensemble activity for the excitatory and inhibitory populations:</p>
-
-\[Ens_E(t;\Delta t) =
-\frac{1}{N_E}
-\sum_{n \in E}
-\sum_{t' \in [t,t+\Delta t]} S_n(t'),\]
-
-\[Ens_I(t;\Delta t) =
-\frac{1}{N_I}
-\sum_{n \in I}
-\sum_{t' \in [t,t+\Delta t]} S_n(t').\]
-
-<p>The observable of interest is the signed ensemble fluctuation:</p>
-
-\[f_{\mathrm{obs}}(t;\Delta t) =
-Ens_E(t;\Delta t) - Ens_I(t;\Delta t).\]
-
-<p>This quantity is deliberately macroscopic. It is not meant to reconstruct the full microstate of the circuit. Instead, it asks whether a large heterogeneous population has a collective degree of freedom that remains meaningful after coarse-graining. If such a quantity preserves its structure across scales, then it may function as an order parameter for cortical state organization.</p>
-
-<p>This distinction matters because the cortex is deeply multiscale. The behavior of a cortical circuit is not simply the sum of single-cell properties. Local recurrent interactions, inhibitory feedback, neuromodulatory state, dendritic filtering, population synchrony, traveling waves, and large-scale oscillations all interact. A theory that stops at single-neuron input balance risks missing the collective regime in which the cortex actually operates.</p>
-
-<hr />
-
-<h2 id="why-a-renormalization-mindset">Why a renormalization mindset?</h2>
-
-<p>Mean-field and neural mass models have been extremely useful in theoretical neuroscience. They replace heterogeneous microscopic interactions by effective average variables such as population firing rates, membrane potentials, or fields over cortical space. This strategy can reveal oscillations, instabilities, bifurcations, and wave-like dynamics.</p>
-
-<p>But mean-field descriptions can also average away precisely what matters. Spiking data are non-Gaussian, bursty, temporally structured, and state-dependent. The cortex does not merely smooth into a homogeneous field when viewed at larger scales. Some microscopic details disappear under coarse-graining, but others survive. The question is: <strong>which structures remain invariant?</strong></p>
-
-<p>This is where the renormalization group provides a useful conceptual guide. In physics, RG does not simply mean averaging. It means systematically integrating out degrees of freedom, rescaling the remaining variables, and studying whether the system flows toward a fixed point, away from it, or along an extended manifold. Fixed points reveal scale invariance. Relevant perturbations reveal which parameters matter. Broken symmetries reveal how new macroscopic states emerge.</p>
-
-<p>The approach in this paper is not a full spatial RG of cortical tissue. It is a <strong>temporal coarse-graining</strong> of ensemble spiking activity. The bin size $\Delta t$ is varied logarithmically from millisecond to multi-second scales. At each scale, the excitatory and inhibitory ensemble signals are recomputed and compared. The aim is to ask whether population E/I balance has an invariant structure under temporal coarse-graining.</p>
-
-<p>If excitation and inhibition were independent processes, or if the observed balance were merely a consequence of averaging many spikes, the central limit theorem would predict a simple reduction of variance with increasing bin size. Instead, the paper finds a slower, sublinear scaling of the variance of $f_{\mathrm{obs}}$. This indicates that the balance is not a trivial statistical artifact. It reflects structured temporal correlations between excitatory and inhibitory ensemble activity that persist across scales.</p>
-
-<hr />
-
-<h2 id="the-empirical-system-multielectrode-recordings-across-cortical-states">The empirical system: multielectrode recordings across cortical states</h2>
-
-<p>The analysis uses multielectrode recordings from human temporal cortex, obtained with Utah arrays implanted in cortical layers II/III. These arrays provide simultaneous recordings from many units across a local cortical patch, together with local field potentials and state labels from wakefulness and sleep. Units are classified as excitatory or inhibitory using extracellular waveform features and short-latency interaction structure.</p>
-
-<p>This dataset is not a complete sampling of a cortical column. No current multielectrode array captures all neurons in a local volume. A Utah array samples only a tiny fraction of the neurons contained in the underlying cortical tissue. This limitation is important. The results should therefore be understood as conservative estimates of population-level structure. If scale-invariant E/I balance is already visible under severe subsampling, denser recordings may reveal an even richer geometry of ensemble balance across local and mesoscale cortical tissue.</p>
-
-<p>The paper studies three related regimes:</p>
-
-<ol>
-  <li><strong>Normal vigilance states</strong>, including wakefulness, REM sleep, light sleep, and slow-wave sleep.</li>
-  <li><strong>Scale transformations</strong>, obtained by temporal coarse-graining from milliseconds to seconds.</li>
-  <li><strong>Pathological excursions</strong>, especially electrographic seizures and post-ictal recovery.</li>
-</ol>
-
-<p>The point is not merely to compare states. The point is to ask whether a shared macroscopic symmetry persists across states, and how different states break that symmetry in controlled or pathological ways.</p>
-
-<hr />
-
-<h2 id="scale-invariant-mirroring-of-excitation-and-inhibition">Scale-invariant mirroring of excitation and inhibition</h2>
-
-<p>The first result is visually simple but conceptually important. Across wake, REM, light sleep, and slow-wave sleep, normalized ensemble excitation and inhibition track one another closely across temporal scales. When plotted against each other, the joint distribution of $Ens_E$ and $Ens_I$ forms elongated ellipsoids aligned along the diagonal corresponding to balanced activity.</p>
-
-<p>This geometry is significant. The diagonal direction corresponds to co-fluctuation of excitation and inhibition. The orthogonal direction corresponds to imbalance: moments when excitation transiently dominates inhibition, or inhibition dominates excitation. Under coarse-graining, the orthogonal width contracts, but the diagonal organization remains. This means that coarse-graining reduces fast fluctuations without destroying the fundamental E/I coordination.</p>
-
-<p>The balance is therefore not a static equality of firing rates. It is a dynamical relationship between two population variables. Excitation and inhibition fluctuate, but they fluctuate together. The symmetry is not exact at every instant; rather, it is statistically maintained across time and scale.</p>
-
-<p>This is why I call the system an edge of symmetry. The cortex is not perfectly symmetric. Perfect symmetry would be computationally inert. But neither is it unconstrained. The system operates near a balanced manifold and explores structured deviations around it.</p>
-
-<hr />
-
-<h2 id="randomization-destroys-the-symmetry">Randomization destroys the symmetry</h2>
-
-<p>A central concern in any population analysis is whether the observed structure is trivial. Perhaps excitation and inhibition appear balanced simply because both populations have matched mean rates, or because coarse-graining smooths everything into a common trend.</p>
-
-<p>To test this, the paper uses two surrogate procedures.</p>
-
-<p>The first randomly permutes inter-spike intervals of the pooled excitatory and inhibitory ensemble spike trains. This preserves spike counts and the empirical ISI distribution within each population but destroys the original temporal ordering.</p>
-
-<p>The second circularly shifts individual spike trains by random offsets. This preserves each neuron’s internal spike timing structure but disrupts cross-neuron alignment.</p>
-
-<p>Both procedures preserve important marginal statistics. But both destroy the precise temporal relationship between excitatory and inhibitory ensemble activity.</p>
-
-<p>The result is decisive. The structured diagonal ellipsoids in the $Ens_E \times Ens_I$ plane become isotropic clouds. The scale-invariant geometry disappears. The collapse-curve structure described below is also destroyed. Thus, ensemble E/I balance is not merely a product of matched rates or averaging. It depends on temporally coordinated population structure.</p>
-
-<p>This is an important constraint for models. A model that reproduces firing rate distributions but not the joint temporal coordination of excitation and inhibition has missed the phenomenon.</p>
-
-<hr />
-
-<h2 id="collapse-curves-and-universality">Collapse curves and universality</h2>
-
-<p>One of the main tools introduced in the paper is a collapse-curve analysis inspired by avalanche physics and crackling noise.</p>
-
-<p>For each timescale $\Delta t$, the values of</p>
-
-\[f_{\mathrm{obs}}(t;\Delta t)\]
-
-<p>are sorted, cumulatively summed, and rescaled. If the structure of E/I fluctuations is scale-invariant, then curves from different $\Delta t$ should collapse onto a common shape. In physical systems, such data collapse is often taken as evidence that different microscopic realizations are governed by the same effective scaling law.</p>
-
-<p>In the cortical data, the empirical curves from millisecond to multi-second scales collapse onto a common symmetric master curve. Remarkably, this collapse is preserved across wakefulness, REM sleep, light sleep, and slow-wave sleep.</p>
-
-<p>This does not mean that all brain states are identical. They are not. The point is subtler: after the appropriate coarse-graining and normalization, the fluctuation structure of ensemble E/I balance has a state-independent component. The cortex appears to preserve a universal balanced backbone across states, while allowing state-specific deviations around it.</p>
-
-<p>The randomization tests sharpen the interpretation. Surrogate data do not collapse onto the empirical master curve, except partially at the coarsest scales where much of the fine temporal structure has been averaged out. This confirms that the collapse is not an inevitable result of normalization. It reflects a real temporal organization of population activity.</p>
-
-<p>For physicists, this is the closest analogy to an RG fixed-point signature in the paper. For neuroscientists, the important point is that population E/I balance is not simply stable in a mean-rate sense; it has a multiscale statistical form.</p>
-
-<hr />
-
-<h2 id="partition-curves-the-cortex-does-not-average-into-homogeneity">Partition curves: the cortex does not average into homogeneity</h2>
-
-<p>If excitation and inhibition remain balanced across scales, one might imagine that cortical activity simply becomes homogeneous under coarse-graining. The partition-curve analysis shows that this is not the case.</p>
-
-<p>A partition curve measures how unequally ensemble spikes are distributed across time bins. If activity were uniformly distributed, the curve would lie near the diagonal. If a small fraction of time bins contained a large fraction of spikes, the curve would be strongly convex.</p>
-
-<p>The empirical partition curves remain convex across scales. Coarse-graining moves them closer to the diagonal, as expected, but it does not erase the inequality. Even at coarse timescales, activity remains bursty and inhomogeneous.</p>
-
-<p>This result is important because it prevents a misleading interpretation of balance. Ensemble E/I balance does not imply a smooth Poisson-like background. The cortex maintains balance while preserving temporally concentrated activity. In statistical-mechanics language, coarse-graining reduces some degrees of freedom but does not eliminate structured heterogeneity. The macroscopic balanced variable coexists with burst-like microstate accessibility.</p>
-
-<p>This is one reason classical Poisson or simple renewal descriptions are insufficient. The cortex is not just a rate process with independent intervals. Its ensemble activity contains serial dependencies, nonstationary fluctuations, and coordinated population events. The partition curve provides a distribution-free way to quantify that inhomogeneity.</p>
-
-<hr />
-
-<h2 id="state-dependent-symmetry-breaking">State-dependent symmetry breaking</h2>
-
-<p>If the collapse curves suggest an invariant balanced backbone, the next question is how different brain states differ. Wakefulness, REM sleep, light sleep, and slow-wave sleep are not interchangeable. They support different forms of sensory processing, internal dynamics, memory consolidation, and arousal regulation. A useful theory must explain both the invariant and the state-specific.</p>
-
-<p>To address this, the paper introduces a <strong>Multiscale Normalized Co-occurrence Matrix</strong> (MNCM). Conceptually, this treats excitation, inhibition, and scale as a joint space. The analysis measures how often particular levels of excitation and inhibition co-occur across offsets in this multiscale space, then extracts features such as:</p>
-
-<ul>
-  <li>correlation,</li>
-  <li>contrast,</li>
-  <li>dissimilarity,</li>
-  <li>homogeneity,</li>
-  <li>energy,</li>
-  <li>entropy.</li>
-</ul>
-
-<p>These features are adapted from texture-analysis methods, but here the “texture” is not an image. It is the multiscale joint structure of excitation and inhibition.</p>
-
-<p>The result is that different vigilance states occupy distinct regions of feature space. Wakefulness shows high homogeneity of E/I co-occurrence. Non-REM sleep states show stronger entropy and contrast structure, consistent with temporally localized alternations such as slow oscillatory activity. REM sleep displays a distinct profile, plausibly reflecting internally generated processing during a state that is physiologically sleep but dynamically closer to waking in some respects.</p>
-
-<p>This is the sense in which the cortex exhibits <strong>controlled symmetry breaking</strong>. The global balanced structure remains, but the detailed co-occurrence geometry changes across states. The system does not abandon E/I balance in order to enter different functional regimes. Instead, it modulates the way balance is locally and temporally expressed.</p>
-
-<p>A useful analogy is not a system moving between unrelated attractors, but a system moving along a constrained manifold. Each vigilance state corresponds to a different region of this manifold. The shared constraint is ensemble E/I balance. The state-specific computation is expressed through structured deviations from perfect symmetry.</p>
-
-<hr />
-
-<h2 id="beyond-a-single-self-organized-critical-point">Beyond a single self-organized critical point</h2>
-
-<p>The language of criticality has been influential in neuroscience, especially through neuronal avalanche studies and self-organized criticality. But the cortex is not a sandpile. A single control-parameter-free SOC attractor is unlikely to capture the full richness of cortical dynamics, especially because excitation and inhibition are biologically distinct populations with different cellular, synaptic, and network roles.</p>
-
-<p>The present work points to a different picture: not a single critical point, but an <strong>extended critical manifold</strong>. Along this manifold, ensemble E/I balance remains scale-invariant, but different cortical states correspond to different structured symmetry breakings. This view is also consistent with previous work showing that naive avalanche interpretations can fail under rigorous statistical testing, and that maximum entropy models that ignore inhibitory neurons can misrepresent the synchrony structure of cortical populations.</p>
-
-<p>The key theoretical point is that the excitatory/inhibitory distinction is not a detail to be averaged away. It is a fundamental axis of cortical organization. A homogeneous model of population activity may reproduce some scaling laws while missing the biological mechanism that stabilizes them. By explicitly separating excitation and inhibition, one obtains a more constrained and physiologically interpretable picture of cortical criticality.</p>
-
-<p>In this framework, criticality is not simply the presence of a power law. It is the persistence of structured correlations under coarse-graining, the existence of invariant macroscopic forms, and the presence of state-dependent relevant perturbations. Ensemble E/I balance provides one candidate order parameter for this structure.</p>
-
-<hr />
-
-<h2 id="seizure-as-pathological-symmetry-breaking">Seizure as pathological symmetry breaking</h2>
-
-<p>Normal vigilance states appear to involve controlled departures from perfect balance. Seizures provide a more extreme case: a pathological breakdown of the balanced manifold.</p>
-
-<p>During electrographic seizures, excitatory and inhibitory ensemble dynamics become strongly decoupled. The signed fluctuation</p>
-
-\[f_{\mathrm{obs}}(t) = Ens_E(t) - Ens_I(t)\]
-
-<p>deviates dramatically from its balanced regime. At the same time, local field potentials undergo abrupt changes in their time-frequency structure.</p>
-
-<p>To connect spiking activity to population-level field dynamics, the paper reconstructs an estimated synaptic current by convolving excitatory and inhibitory spikes with exponential kernels and subtracting inhibitory from excitatory contributions:</p>
-
-\[C(t) =
-\left(
-\sum_{t_i' \in D_E}
-e^{-(t-t_i')/\tau_E}
-\right)
--
-\left(
-\sum_{t_j' \in D_I}
-e^{-(t-t_j')/\tau_I}
-\right),\]
-
-<p>with excitatory and inhibitory time constants chosen to reflect approximate synaptic current kinetics.</p>
-
-<p>Wavelet coherence and ridge extraction then reveal multiscale signatures of seizure onset and evolution. The seizure is not merely a local increase in firing. It is a system-level reorganization across spikes, estimated synaptic current, and LFP frequency structure.</p>
-
-<p>This supports the interpretation of seizure as <strong>pathological symmetry breaking</strong>: a transient excursion away from the balanced manifold that normally constrains cortical dynamics.</p>
-
-<hr />
-
-<h2 id="the-post-ictal-reset-and-the-balance-homeostat">The post-ictal reset and the balance homeostat</h2>
-
-<p>Perhaps the most striking observation is not only that seizures disrupt balance, but that the system returns.</p>
-
-<p>By tracking the signed cumulative activity,</p>
-
-\[S(t) =
-\sum_{t' \leq t}
-\left[
-Ens_E(t') - Ens_I(t')
-\right],\]
-
-<p>the paper shows that seizure onset produces a large deviation from the expected balanced trajectory. But after seizure termination, the trajectory gradually returns toward the pre-seizure balance line over roughly hundreds of seconds.</p>
-
-<p>This suggests the presence of a large-scale <strong>balance homeostat</strong>. The term is meant functionally: some combination of synaptic, cellular, network, and neuromodulatory mechanisms appears capable of restoring the ensemble E/I set point after a severe perturbation.</p>
-
-<p>This recovery is theoretically important. If seizures were simply transitions into a new attractor, one might expect the system to settle into a different regime. Instead, the observed trajectory suggests a transient escape from a constrained manifold followed by active return. The cortex behaves not like an equilibrium system relaxing into a passive minimum, but like a dissipative biological system that spends energy maintaining a dynamically unstable form of organization.</p>
-
-<p>The observation also has clinical implications. If seizure pathology involves a breakdown of multiscale E/I balance, then therapeutic strategies might be framed not only in terms of reducing excitability, but also in terms of restoring the mechanisms that stabilize ensemble balance.</p>
-
-<hr />
-
-<h2 id="why-symmetrys-edge">Why “symmetry’s edge”?</h2>
-
-<p>The phrase “symmetry’s edge” is meant to capture a specific dynamical regime.</p>
-
-<p>A perfectly symmetric system would have no useful differentiation. A completely broken system would lose stability. The cortex appears to operate between these extremes. It maintains a large-scale symmetry between excitation and inhibition, but continually breaks that symmetry in local, transient, and state-specific ways.</p>
-
-<p>This is different from symmetry breaking in equilibrium systems such as magnets or crystals, where the system settles into a lower-energy ordered phase. Cortex is not an equilibrium material. It is a living, dissipative, metabolically expensive system. It must constantly maintain itself far from equilibrium. In that setting, symmetry is not simply broken once and for all. It is continually broken and restored.</p>
-
-<p>This links the paper to a broader tradition in physics, from Anderson’s “More is Different” to Prigogine’s dissipative structures. Large biological systems may exhibit collective laws that are not obvious from their microscopic components. Their symmetries may be dynamically maintained rather than statically imposed. Their broken symmetries may be functional rather than merely structural.</p>
-
-<p>For cortex, the conjecture is that ensemble E/I balance is one such dynamically maintained symmetry. Computation occurs through structured deviations from it.</p>
-
-<hr />
-
-<h2 id="what-this-framework-adds">What this framework adds</h2>
-
-<p>The paper contributes three main ideas.</p>
-
-<p>First, it reframes E/I balance as a <strong>multiscale ensemble phenomenon</strong>. Input balance remains essential, but it is not the whole story. Population-level E/I balance may serve as a macroscopic order parameter connecting spikes, local circuits, vigilance states, and pathological transitions.</p>
-
-<p>Second, it introduces a set of <strong>distribution-free and scale-aware descriptors</strong> for cortical ensemble activity: collapse curves, partition curves, and MNCM features. These tools are designed for nonstationary, non-Gaussian, temporally structured neural data, where classical assumptions of Poisson firing or simple renewal statistics are inadequate.</p>
-
-<p>Third, it proposes that cortex operates on an <strong>extended critical manifold</strong> rather than at a single SOC-like point. This manifold is stabilized by recurrent excitatory/inhibitory interactions and modulated by state-dependent symmetry breaking. Seizures correspond to extreme excursions from this manifold, followed by homeostatic return.</p>
-
-<p>This picture does not claim that the cortex is literally an equilibrium critical system. Nor does it claim that temporal coarse-graining alone is a complete RG theory of cortex. The claim is more modest and, I think, more useful: statistical physics gives us a language for identifying invariances, order parameters, and relevant perturbations in neural population data. Ensemble E/I balance appears to be one such invariant.</p>
-
-<hr />
-
-<h2 id="limitations-and-next-steps">Limitations and next steps</h2>
-
-<p>Several limitations are important.</p>
-
-<p>The recordings are highly subsampled relative to the number of neurons in the underlying cortical tissue. A Utah array provides access to a valuable but incomplete view of local population dynamics. Future high-density recordings should make it possible to test whether the same ensemble E/I invariances hold across larger spatial fields, neighboring cortical columns, and laminar structure.</p>
-
-<p>The coarse-graining performed here is temporal rather than spatial. A fuller theory should combine temporal and spatial renormalization, especially because cortical activity includes traveling waves, anisotropic propagation, laminar interactions, and long-range coupling.</p>
-
-<p>The E/I classification is based on extracellular signatures and interaction criteria, which are useful but imperfect. Future work combining electrophysiology with cell-type-specific labeling, transcriptomics, or multimodal anatomical information could sharpen the link between cellular identity and ensemble dynamics.</p>
-
-<p>The seizure analysis is suggestive but should be extended to larger cohorts, different seizure types, and more diverse cortical regions. The post-ictal reset is especially interesting, but the mechanisms remain unresolved.</p>
-
-<p>The theoretical next step is to build models that reproduce not just firing rates or pairwise correlations, but the full set of observed constraints: diagonal E/I geometry, sublinear variance scaling, collapse-curve universality, partition-curve inhomogeneity, MNCM state dependence, and post-ictal recovery. A successful model should explain why balance is scale-invariant, how symmetry breaking is controlled, and what mechanisms restore the manifold after pathological excursions.</p>
-
-<hr />
-
-<h2 id="toward-a-statistical-physics-of-cortical-state-space">Toward a statistical physics of cortical state space</h2>
-
-<p>A quantitative theory of cortex should not begin by assuming that one scale is privileged. Nor should it assume that cognition, oscillations, spikes, and synapses can be cleanly separated into independent explanatory layers. The cortex is a multiscale dynamical system. Its effective laws may only become visible when we ask which quantities survive coarse-graining.</p>
-
-<p>In this paper, ensemble excitation/inhibition balance emerges as one such quantity. It persists across time scales, across vigilance states, and even reappears after pathological disruption. At the same time, it is not rigid: wakefulness, REM sleep, slow-wave sleep, and seizures all reshape the geometry of balance.</p>
-
-<p>That combination is the essential point. The cortex is stable because it maintains balance. It is flexible because it breaks balance locally and transiently. It is pathological when the break becomes too large. And it recovers when the system restores the balanced manifold.</p>
-
-<p>This is the edge of symmetry: a regime where the cortex remains close enough to a universal organizing principle to preserve stability, but far enough from exact symmetry to compute, adapt, sleep, dream, and recover.</p>
-
-<hr />]]></content><author><name>Nima Dehghani</name></author><category term="cortical dynamics" /><category term="excitation-inhibition balance" /><category term="statistical physics" /><category term="complex systems" /><category term="criticality" /><category term="sleep" /><category term="seizures" /><summary type="html"><![CDATA[Companion post to: Symmetry’s Edge in Cortical Dynamics: Multiscale Dynamics of Ensemble Excitation and Inhibition Nima Dehghani arXiv . (2025) DOI: https://doi.org/10.48550/arXiv.2306.11965]]></summary></entry></feed>
+</ul>]]></content><author><name>Nima Dehghani</name></author><category term="open-science" /><category term="neurophysiology" /><category term="ODIN" /><category term="DANDI" /><category term="NWB" /><category term="computational-neuroscience" /><category term="neuroinformatics" /><summary type="html"><![CDATA[Companion post to: Open Data In Neurophysiology: Advancements, Solutions &amp; Challenges Colleen J. Gillon, Cody Baker, Ryan Ly, Edoardo Balzani, Bingni W. Brunton, Manuel Schottdorf, Satrajit Ghosh and Nima Dehghani eNeuro 20 November 2025, 12 (11) ENEURO.0486-24.2025 DOI: https://doi.org/10.1523/ENEURO.0486-24.2025]]></summary></entry></feed>

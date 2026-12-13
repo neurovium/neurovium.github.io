@@ -1,9 +1,9 @@
 {
   "meta": {
-    "paper_count": 32,
-    "concept_count": 200,
-    "edge_count": 583,
-    "tfidf": false
+    "paper_count": 33,
+    "concept_count": 207,
+    "edge_count": 564,
+    "tfidf": true
   },
   "nodes": [
     {
@@ -160,6 +160,24 @@
         "Morphoelectric",
         "Cell Type",
         "Cortex"
+      ]
+    },
+    {
+      "id": "MiddleWay-Vmem",
+      "kind": "paper",
+      "title": "The Middle Way in Cellular Information Processing: Bioelectric Patterns as a Mesoscopic Computational Layer",
+      "year": 2026,
+      "url": "/papers/MiddleWay-Vmem/",
+      "wash": "--wash-plum",
+      "tags": [
+        "Bioelectricity",
+        "Ion channels",
+        "Membrane Voltage",
+        "Gap Junctions",
+        "Bistability",
+        "Pattern Memory",
+        "Computational Closure",
+        "Physical Computing"
       ]
     },
     {
@@ -608,7 +626,7 @@
       "wash": "--wash-rust",
       "blurb": "",
       "curated": false,
-      "weight": 4
+      "weight": 3
     },
     {
       "id": "Adaptive Systems",
@@ -626,7 +644,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 4
+      "weight": 3
     },
     {
       "id": "Automated Scientific Discovery",
@@ -644,7 +662,7 @@
       "wash": "--wash-plum",
       "blurb": "",
       "curated": false,
-      "weight": 3
+      "weight": 1
     },
     {
       "id": "Bio-inspired AI",
@@ -653,13 +671,22 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 1
     },
     {
       "id": "bio-inspired AI",
       "kind": "concept",
       "name": "bio-inspired AI",
       "wash": "--wash-slate",
+      "blurb": "",
+      "curated": false,
+      "weight": 2
+    },
+    {
+      "id": "Bioelectricity",
+      "kind": "concept",
+      "name": "Bioelectricity",
+      "wash": "--wash-rust",
       "blurb": "",
       "curated": false,
       "weight": 1
@@ -687,6 +714,15 @@
       "kind": "concept",
       "name": "Biophysical computation",
       "wash": "--wash-dust",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
+      "id": "Bistability",
+      "kind": "concept",
+      "name": "Bistability",
+      "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
       "weight": 1
@@ -743,7 +779,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Cell Type",
@@ -797,7 +833,7 @@
       "wash": "--wash-slate",
       "blurb": "Any operation that throws away short-scale degrees of freedom while preserving long-scale ones. Each MLP layer is, we claim, an instance.",
       "curated": true,
-      "weight": 3
+      "weight": 1
     },
     {
       "id": "Coarse-Graining",
@@ -860,7 +896,16 @@
       "wash": "--wash-teal",
       "blurb": "",
       "curated": false,
-      "weight": 8
+      "weight": 4
+    },
+    {
+      "id": "Computational Closure",
+      "kind": "concept",
+      "name": "Computational Closure",
+      "wash": "--wash-teal",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
     },
     {
       "id": "computational closure",
@@ -887,7 +932,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Cortex",
@@ -896,7 +941,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 10
     },
     {
       "id": "cortical down-state",
@@ -1076,7 +1121,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 15
+      "weight": 3
     },
     {
       "id": "Dynamics",
@@ -1085,7 +1130,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 8
+      "weight": 7
     },
     {
       "id": "EEG",
@@ -1094,7 +1139,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 7
+      "weight": 8
     },
     {
       "id": "EEG/MEG asynchrony",
@@ -1148,7 +1193,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 7
+      "weight": 5
     },
     {
       "id": "Emergent Computation",
@@ -1211,7 +1256,7 @@
       "wash": "--wash-teal",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 6
     },
     {
       "id": "Excitation-Inhibition (E/I) Balance",
@@ -1304,6 +1349,15 @@
       "weight": 1
     },
     {
+      "id": "Gap Junctions",
+      "kind": "concept",
+      "name": "Gap Junctions",
+      "wash": "--wash-slate",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
       "id": "graph topology",
       "kind": "concept",
       "name": "graph topology",
@@ -1391,7 +1445,7 @@
       "wash": "--wash-plum",
       "blurb": "",
       "curated": false,
-      "weight": 8
+      "weight": 7
     },
     {
       "id": "interpretability",
@@ -1428,6 +1482,15 @@
       "blurb": "",
       "curated": false,
       "weight": 1
+    },
+    {
+      "id": "Ion channels",
+      "kind": "concept",
+      "name": "Ion channels",
+      "wash": "--wash-plum",
+      "blurb": "",
+      "curated": false,
+      "weight": 2
     },
     {
       "id": "Ising Model",
@@ -1484,6 +1547,15 @@
       "weight": 7
     },
     {
+      "id": "Membrane Voltage",
+      "kind": "concept",
+      "name": "Membrane Voltage",
+      "wash": "--wash-amber",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
       "id": "MICrONS",
       "kind": "concept",
       "name": "MICrONS",
@@ -1508,7 +1580,7 @@
       "wash": "--wash-teal",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Morphoelectric",
@@ -1616,7 +1688,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 7
+      "weight": 6
     },
     {
       "id": "Network Motifs",
@@ -1634,7 +1706,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 3
     },
     {
       "id": "Neural network architecture.",
@@ -1652,7 +1724,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Neural signal reconstruction",
@@ -1715,7 +1787,7 @@
       "wash": "--wash-rust",
       "blurb": "",
       "curated": false,
-      "weight": 5
+      "weight": 6
     },
     {
       "id": "Non-Classical Computing",
@@ -1760,7 +1832,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 1
     },
     {
       "id": "Optimization",
@@ -1769,7 +1841,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Oscillation",
@@ -1790,6 +1862,15 @@
       "weight": 1
     },
     {
+      "id": "Pattern Memory",
+      "kind": "concept",
+      "name": "Pattern Memory",
+      "wash": "--wash-amber",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
       "id": "phase shuffling",
       "kind": "concept",
       "name": "phase shuffling",
@@ -1805,7 +1886,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 4
     },
     {
       "id": "physical computing",
@@ -1814,7 +1895,7 @@
       "wash": "--wash-teal",
       "blurb": "",
       "curated": false,
-      "weight": 3
+      "weight": 2
     },
     {
       "id": "Physical computing",
@@ -1823,7 +1904,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 1
     },
     {
       "id": "Physical Computing",
@@ -1832,7 +1913,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Physics-Informed AI",
@@ -1922,7 +2003,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 1
     },
     {
       "id": "recurrence",
@@ -1931,7 +2012,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "recurrent",
@@ -1940,7 +2021,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 5
     },
     {
       "id": "recurrent learning",
@@ -1976,7 +2057,7 @@
       "wash": "--wash-rust",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "reservoir computing",
@@ -1985,7 +2066,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Resistive-Medium",
@@ -2048,7 +2129,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 3
     },
     {
       "id": "Seizure",
@@ -2093,7 +2174,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 11
     },
     {
       "id": "Sleep-Wake Dynamics",
@@ -2111,7 +2192,7 @@
       "wash": "--wash-plum",
       "blurb": "",
       "curated": false,
-      "weight": 1
+      "weight": 2
     },
     {
       "id": "Slow-Wave Sleep (SWS)",
@@ -2183,7 +2264,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 5
+      "weight": 2
     },
     {
       "id": "Spatiotemporal",
@@ -2201,7 +2282,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 5
+      "weight": 6
     },
     {
       "id": "Spindle",
@@ -2237,7 +2318,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 4
+      "weight": 3
     },
     {
       "id": "Structure–Function Coupling",
@@ -2291,7 +2372,7 @@
       "wash": "--wash-amber",
       "blurb": "",
       "curated": false,
-      "weight": 3
+      "weight": 5
     },
     {
       "id": "Systems Biology",
@@ -2381,7 +2462,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 3
     },
     {
       "id": "wiring economy",
@@ -2396,38 +2477,14 @@
   "links": [
     {
       "source": "AI",
-      "target": "Bio-inspired AI",
-      "weight": 0.5,
-      "kind": "cooccur"
-    },
-    {
-      "source": "AI",
-      "target": "Complex Systems",
-      "weight": 0.5,
-      "kind": "cooccur"
-    },
-    {
-      "source": "AI",
       "target": "adaptive",
-      "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "AI",
-      "target": "bio-inspired",
-      "weight": 0.75,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Bio-inspired AI",
-      "target": "bio-inspired",
-      "weight": 0.6667,
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "Category Theory",
-      "target": "Computation",
-      "weight": 0.25,
+      "target": "Physical Computation",
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
@@ -2438,32 +2495,26 @@
     },
     {
       "source": "Category Theory",
-      "target": "physical computing",
+      "target": "dynamics",
       "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "Circuits",
       "target": "Computation",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Circuits",
-      "target": "Dynamics",
-      "weight": 0.2222,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
       "source": "Circuits",
       "target": "Emergence",
-      "weight": 0.25,
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Circuits",
       "target": "Network",
-      "weight": 0.25,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
@@ -2473,231 +2524,159 @@
       "kind": "cooccur"
     },
     {
-      "source": "Coarse-Graining",
-      "target": "coarse-graining",
-      "weight": 0.6667,
+      "source": "Collective Dynamics",
+      "target": "Excitation",
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Collective Dynamics",
       "target": "Inhibition",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Collective Dynamics",
-      "target": "Statistical Physics",
-      "weight": 0.5,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
       "source": "Complex Systems",
       "target": "adaptive",
-      "weight": 0.5,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Complex Systems",
-      "target": "bio-inspired",
       "weight": 0.6667,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Complexity",
-      "target": "Emergence",
-      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "Complexity",
       "target": "Noise",
-      "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Compositionality",
-      "target": "Computation",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Compositionality",
-      "target": "Dynamics",
-      "weight": 0.2222,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
       "source": "Compositionality",
       "target": "Emergence",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Compositionality",
-      "target": "Physical computing",
-      "weight": 0.6667,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Compositionality",
-      "target": "dynamics",
-      "weight": 0.2,
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Computation",
       "target": "Decomposition",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "Effective theories",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "Motif",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "NeuroAI",
-      "weight": 0.375,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "Physical computing",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "RNNs",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "Recurrence",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "biological computation",
       "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "Computation",
-      "target": "coarse-graining",
-      "weight": 0.2222,
+      "target": "Effective theories",
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "Computation",
-      "target": "dynamics",
-      "weight": 0.2778,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "modularity",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "physical computing",
-      "weight": 0.375,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Computation",
-      "target": "recurrent",
+      "target": "neural computation",
       "weight": 0.4,
       "kind": "cooccur"
     },
     {
       "source": "Computation",
-      "target": "spatiotemporal",
-      "weight": 0.1818,
+      "target": "recurrent",
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
-      "source": "Computation",
-      "target": "wiring economy",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Cortex",
-      "target": "Dynamics",
-      "weight": 0.1667,
+      "source": "Control",
+      "target": "Network",
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "EEG",
-      "weight": 0.1818,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "Inhibition",
+      "weight": 0.2143,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "LFP",
       "weight": 0.2727,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "MEG",
-      "weight": 0.1818,
+      "weight": 0.2143,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
-      "target": "Network",
-      "weight": 0.1818,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Cortex",
-      "target": "Oscillation",
-      "weight": 0.375,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Cortex",
-      "target": "Sleep",
+      "target": "Modulation",
       "weight": 0.2,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
-      "target": "Spike",
-      "weight": 0.2222,
+      "target": "Network",
+      "weight": 0.2308,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "Oscillation",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "Sleep",
+      "weight": 0.3125,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "Spindle",
-      "weight": 0.2222,
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "Statistical Physics",
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "Synchrony",
-      "weight": 0.2857,
+      "weight": 0.3636,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "Thalamocortical",
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
       "source": "Cortex",
       "target": "Thalamus",
-      "weight": 0.5,
+      "weight": 0.1818,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "bio-inspired AI",
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "focal asynchronous oscillation",
+      "weight": 0.1818,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Cortex",
+      "target": "recurrent",
+      "weight": 0.1538,
       "kind": "cooccur"
     },
     {
@@ -2707,81 +2686,69 @@
       "kind": "cooccur"
     },
     {
-      "source": "Dynamics",
-      "target": "EEG",
-      "weight": 0.1538,
+      "source": "Decomposition",
+      "target": "neural computation",
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "Dynamics",
       "target": "Emergence",
-      "weight": 0.3636,
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Dynamics",
+      "target": "Excitation",
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
       "source": "Dynamics",
       "target": "Information Theory",
-      "weight": 0.2,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Dynamics",
-      "target": "LFP",
-      "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Dynamics",
-      "target": "Multiscale",
-      "weight": 0.2,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Dynamics",
-      "target": "Network",
-      "weight": 0.1538,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Dynamics",
-      "target": "Spatiotemporal",
       "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Dynamics",
-      "target": "Spike",
+      "target": "Ion channels",
+      "weight": 0.2857,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Dynamics",
+      "target": "Multiscale",
+      "weight": 0.375,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Dynamics",
+      "target": "Noise",
       "weight": 0.1818,
       "kind": "cooccur"
     },
     {
       "source": "Dynamics",
-      "target": "Wave",
-      "weight": 0.1667,
+      "target": "Physical Computation",
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Dynamics",
-      "target": "dynamics",
-      "weight": 0.4375,
+      "target": "Spatiotemporal",
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
-      "source": "Dynamics",
-      "target": "recurrent",
-      "weight": 0.1667,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Dynamics",
-      "target": "spatiotemporal",
-      "weight": 0.1818,
+      "source": "EEG",
+      "target": "LFP",
+      "weight": 0.2,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "MEG",
-      "weight": 0.75,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
@@ -2793,259 +2760,289 @@
     {
       "source": "EEG",
       "target": "Noise",
-      "weight": 0.2,
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Oscillation",
-      "weight": 0.5,
-      "kind": "cooccur"
-    },
-    {
-      "source": "EEG",
-      "target": "Scaling",
-      "weight": 0.2857,
-      "kind": "cooccur"
-    },
-    {
-      "source": "EEG",
-      "target": "Sleep",
       "weight": 0.4444,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
+      "target": "Scaling",
+      "weight": 0.2222,
+      "kind": "cooccur"
+    },
+    {
+      "source": "EEG",
+      "target": "Sleep",
+      "weight": 0.3571,
+      "kind": "cooccur"
+    },
+    {
+      "source": "EEG",
       "target": "Source Localization",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Spindle",
-      "weight": 0.5,
+      "weight": 0.625,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Synchrony",
-      "weight": 0.4286,
+      "weight": 0.4444,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Thalamocortical",
-      "weight": 0.4286,
+      "weight": 0.375,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Thalamus",
+      "weight": 0.2222,
+      "kind": "cooccur"
+    },
+    {
+      "source": "EEG",
+      "target": "dendritic current",
       "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "focal asynchronous oscillation",
-      "weight": 0.4286,
+      "weight": 0.375,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "intracranial EEG",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "thalamocortical core",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "thalamocortical matrix",
-      "weight": 0.2857,
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Effective theories",
+      "target": "neural computation",
+      "weight": 0.6667,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Emergence",
+      "target": "Excitation",
+      "weight": 0.375,
       "kind": "cooccur"
     },
     {
       "source": "Emergence",
       "target": "Information Theory",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "Inhibition",
-      "weight": 0.1538,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "Multiscale",
-      "weight": 0.375,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "Noise",
-      "weight": 0.2,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "Spatiotemporal",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "Wave",
-      "weight": 0.1818,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "dynamics",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Emergence",
-      "target": "spatiotemporal",
-      "weight": 0.2,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Excitation-Inhibition (E/I) Balance",
-      "target": "Inhibition",
-      "weight": 0.375,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Excitation-Inhibition (E/I) Balance",
-      "target": "Multielectrode Arrays (MEA)",
-      "weight": 0.75,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Excitation-Inhibition (E/I) Balance",
-      "target": "Sleep-Wake Dynamics",
-      "weight": 0.75,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Excitation-Inhibition (E/I) Balance",
-      "target": "Slow-Wave Sleep (SWS)",
-      "weight": 0.75,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Excitation-Inhibition (E/I) Balance",
-      "target": "Spike",
-      "weight": 0.6,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Information Theory",
-      "target": "Spatiotemporal",
-      "weight": 0.4,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Information Theory",
-      "target": "coarse-graining",
-      "weight": 0.4,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Information Theory",
-      "target": "spatiotemporal",
       "weight": 0.2857,
       "kind": "cooccur"
     },
     {
-      "source": "Inhibition",
-      "target": "Multielectrode Arrays (MEA)",
-      "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Inhibition",
-      "target": "Multiscale",
+      "source": "Emergence",
+      "target": "Inhibition",
       "weight": 0.2,
       "kind": "cooccur"
     },
     {
-      "source": "Inhibition",
+      "source": "Emergence",
+      "target": "Multiscale",
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Emergence",
+      "target": "Spatiotemporal",
+      "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Excitation-Inhibition (E/I) Balance",
+      "weight": 0.2857,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Inhibition",
+      "weight": 0.4444,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Multielectrode Arrays (MEA)",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Multiscale",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
       "target": "Network",
-      "weight": 0.1538,
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Sleep",
+      "weight": 0.2143,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Sleep-Wake Dynamics",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Slow-Wave Sleep (SWS)",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation",
+      "target": "Spike",
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Inhibition",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Multielectrode Arrays (MEA)",
+      "weight": 0.75,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Sleep",
+      "weight": 0.2727,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Sleep-Wake Dynamics",
+      "weight": 0.75,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Slow-Wave Sleep (SWS)",
+      "weight": 0.75,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Excitation-Inhibition (E/I) Balance",
+      "target": "Spike",
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Information Theory",
+      "target": "Renormalization Group",
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Information Theory",
+      "target": "Spatiotemporal",
+      "weight": 0.4,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Inhibition",
+      "target": "Multielectrode Arrays (MEA)",
+      "weight": 0.2222,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Inhibition",
+      "target": "Sleep",
+      "weight": 0.2,
       "kind": "cooccur"
     },
     {
       "source": "Inhibition",
       "target": "Sleep-Wake Dynamics",
-      "weight": 0.3333,
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Inhibition",
       "target": "Slow-Wave Sleep (SWS)",
-      "weight": 0.3333,
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Inhibition",
       "target": "Spike",
-      "weight": 0.4444,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Inhibition",
-      "target": "Statistical Physics",
-      "weight": 0.2,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Inhibition",
-      "target": "dynamics",
-      "weight": 0.3529,
+      "weight": 0.3,
       "kind": "cooccur"
     },
     {
       "source": "Inhibition",
       "target": "recurrent",
-      "weight": 0.2727,
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Ion channels",
+      "target": "Noise",
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "LFP",
       "target": "Network",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "LFP",
-      "target": "Spike",
-      "weight": 0.2857,
-      "kind": "cooccur"
-    },
-    {
-      "source": "LFP",
-      "target": "Wave",
       "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "LFP",
-      "target": "dynamics",
-      "weight": 0.1875,
+      "target": "Sleep",
+      "weight": 0.1538,
+      "kind": "cooccur"
+    },
+    {
+      "source": "LFP",
+      "target": "Spike",
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "MEG",
       "target": "Noise",
-      "weight": 0.2,
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
@@ -3057,13 +3054,13 @@
     {
       "source": "MEG",
       "target": "Scaling",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "MEG",
       "target": "Sleep",
-      "weight": 0.625,
+      "weight": 0.3846,
       "kind": "cooccur"
     },
     {
@@ -3081,7 +3078,7 @@
     {
       "source": "MEG",
       "target": "Synchrony",
-      "weight": 0.4286,
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
@@ -3116,6 +3113,12 @@
     },
     {
       "source": "Multielectrode Arrays (MEA)",
+      "target": "Sleep",
+      "weight": 0.3636,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Multielectrode Arrays (MEA)",
       "target": "Sleep-Wake Dynamics",
       "weight": 1.0,
       "kind": "cooccur"
@@ -3129,67 +3132,43 @@
     {
       "source": "Multielectrode Arrays (MEA)",
       "target": "Spike",
-      "weight": 0.8,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Multielectrode Arrays (MEA)",
-      "target": "Wave",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Multielectrode Arrays (MEA)",
-      "target": "dynamics",
-      "weight": 0.1875,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "Multiscale",
-      "target": "dynamics",
-      "weight": 0.1875,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Network",
-      "target": "Oscillation",
-      "weight": 0.2,
+      "target": "Network",
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "Network",
       "target": "Sleep",
-      "weight": 0.1818,
+      "weight": 0.2143,
       "kind": "cooccur"
     },
     {
-      "source": "Network",
-      "target": "Spindle",
-      "weight": 0.2,
+      "source": "Neural Networks",
+      "target": "Noise",
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
-      "source": "Network",
-      "target": "Wave",
-      "weight": 0.1818,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Network",
-      "target": "adaptive",
-      "weight": 0.2222,
+      "source": "NeuroAI",
+      "target": "neural computation",
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "Noise",
       "target": "Source Localization",
-      "weight": 0.4,
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Oscillation",
       "target": "Sleep",
-      "weight": 0.5714,
+      "weight": 0.4545,
       "kind": "cooccur"
     },
     {
@@ -3201,7 +3180,7 @@
     {
       "source": "Oscillation",
       "target": "Synchrony",
-      "weight": 0.6,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
@@ -3214,12 +3193,6 @@
       "source": "Oscillation",
       "target": "Thalamus",
       "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Oscillation",
-      "target": "Wave",
-      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
@@ -3237,6 +3210,24 @@
     {
       "source": "Oscillation",
       "target": "thalamocortical matrix",
+      "weight": 0.4,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Physical Computation",
+      "target": "Physical Computing",
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Physical Computation",
+      "target": "biological computation",
+      "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Physical Computation",
+      "target": "dynamics",
       "weight": 0.4,
       "kind": "cooccur"
     },
@@ -3255,7 +3246,7 @@
     {
       "source": "RNNs",
       "target": "recurrent",
-      "weight": 0.3333,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
@@ -3265,57 +3256,75 @@
       "kind": "cooccur"
     },
     {
-      "source": "Recurrence",
-      "target": "recurrent",
-      "weight": 0.3333,
+      "source": "Sleep",
+      "target": "Sleep-Wake Dynamics",
+      "weight": 0.3636,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Sleep",
+      "target": "Slow-Wave",
+      "weight": 0.1818,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Sleep",
+      "target": "Slow-Wave Sleep (SWS)",
+      "weight": 0.3636,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Sleep",
+      "target": "Spike",
+      "weight": 0.3077,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "Spindle",
-      "weight": 0.8333,
+      "weight": 0.4545,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Sleep",
+      "target": "Statistical Physics",
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "Synchrony",
-      "weight": 0.5,
+      "weight": 0.4545,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "Thalamocortical",
-      "weight": 0.5,
+      "weight": 0.2727,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "Thalamus",
-      "weight": 0.2857,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Sleep",
-      "target": "Wave",
-      "weight": 0.2,
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "focal asynchronous oscillation",
-      "weight": 0.5,
+      "weight": 0.2727,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "thalamocortical core",
-      "weight": 0.3333,
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
       "source": "Sleep",
       "target": "thalamocortical matrix",
-      "weight": 0.3333,
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
@@ -3327,73 +3336,25 @@
     {
       "source": "Sleep-Wake Dynamics",
       "target": "Spike",
-      "weight": 0.8,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Sleep-Wake Dynamics",
-      "target": "Wave",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Sleep-Wake Dynamics",
-      "target": "dynamics",
-      "weight": 0.1875,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "Slow-Wave Sleep (SWS)",
       "target": "Spike",
-      "weight": 0.8,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Slow-Wave Sleep (SWS)",
-      "target": "Wave",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Slow-Wave Sleep (SWS)",
-      "target": "dynamics",
-      "weight": 0.1875,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "Spatiotemporal",
       "target": "adaptive",
-      "weight": 0.4,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Spatiotemporal",
-      "target": "spatiotemporal",
-      "weight": 0.6,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Spike",
-      "target": "Wave",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Spike",
-      "target": "dynamics",
-      "weight": 0.25,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Spike",
-      "target": "recurrent",
-      "weight": 0.2222,
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "Spindle",
       "target": "Synchrony",
-      "weight": 0.6,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
@@ -3406,12 +3367,6 @@
       "source": "Spindle",
       "target": "Thalamus",
       "weight": 0.3333,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Spindle",
-      "target": "Wave",
-      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
@@ -3433,27 +3388,33 @@
       "kind": "cooccur"
     },
     {
-      "source": "Statistical Physics",
-      "target": "dynamics",
-      "weight": 0.1875,
-      "kind": "cooccur"
-    },
-    {
       "source": "Synchrony",
       "target": "Thalamocortical",
-      "weight": 0.5,
+      "weight": 0.6,
       "kind": "cooccur"
     },
     {
       "source": "Synchrony",
       "target": "Thalamus",
-      "weight": 0.5,
+      "weight": 0.3333,
       "kind": "cooccur"
     },
     {
       "source": "Synchrony",
       "target": "focal asynchronous oscillation",
-      "weight": 0.5,
+      "weight": 0.6,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Synchrony",
+      "target": "thalamocortical core",
+      "weight": 0.4,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Synchrony",
+      "target": "thalamocortical matrix",
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
@@ -3475,39 +3436,9 @@
       "kind": "cooccur"
     },
     {
-      "source": "Wave",
-      "target": "dynamics",
-      "weight": 0.1667,
-      "kind": "cooccur"
-    },
-    {
-      "source": "Wave",
-      "target": "spatiotemporal",
-      "weight": 0.2222,
-      "kind": "cooccur"
-    },
-    {
-      "source": "adaptive",
-      "target": "bio-inspired",
-      "weight": 0.4,
-      "kind": "cooccur"
-    },
-    {
-      "source": "adaptive",
-      "target": "optimization",
-      "weight": 0.5,
-      "kind": "cooccur"
-    },
-    {
-      "source": "adaptive",
-      "target": "spatiotemporal",
-      "weight": 0.2857,
-      "kind": "cooccur"
-    },
-    {
       "source": "biological computation",
       "target": "dynamics",
-      "weight": 0.1875,
+      "weight": 0.75,
       "kind": "cooccur"
     },
     {
@@ -3519,19 +3450,31 @@
     {
       "source": "biological computation",
       "target": "physical computing",
-      "weight": 0.75,
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "biological computation",
+      "target": "recurrence",
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "biological computation",
       "target": "recurrent",
-      "weight": 0.4286,
+      "weight": 0.5,
+      "kind": "cooccur"
+    },
+    {
+      "source": "biological computation",
+      "target": "reservoir computing",
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
       "source": "biological computation",
       "target": "spatiotemporal",
-      "weight": 0.2857,
+      "weight": 0.5,
       "kind": "cooccur"
     },
     {
@@ -3543,19 +3486,25 @@
     {
       "source": "dynamics",
       "target": "physical computing",
-      "weight": 0.2,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "dynamics",
       "target": "recurrent",
-      "weight": 0.3125,
+      "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
+      "source": "dynamics",
+      "target": "reservoir computing",
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
       "source": "dynamics",
       "target": "spatiotemporal",
-      "weight": 0.25,
+      "weight": 0.6667,
       "kind": "cooccur"
     },
     {
@@ -3573,7 +3522,7 @@
     {
       "source": "modularity",
       "target": "recurrent",
-      "weight": 0.3333,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
@@ -3583,27 +3532,51 @@
       "kind": "cooccur"
     },
     {
+      "source": "neural computation",
+      "target": "recurrent",
+      "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
       "source": "physical computing",
       "target": "recurrent",
-      "weight": 0.2857,
+      "weight": 0.4,
+      "kind": "cooccur"
+    },
+    {
+      "source": "physical computing",
+      "target": "reservoir computing",
+      "weight": 1.0,
       "kind": "cooccur"
     },
     {
       "source": "physical computing",
       "target": "spatiotemporal",
-      "weight": 0.3333,
+      "weight": 1.0,
+      "kind": "cooccur"
+    },
+    {
+      "source": "recurrent",
+      "target": "reservoir computing",
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
       "source": "recurrent",
       "target": "spatiotemporal",
-      "weight": 0.2222,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
       "source": "recurrent",
       "target": "wiring economy",
-      "weight": 0.3333,
+      "weight": 0.4,
+      "kind": "cooccur"
+    },
+    {
+      "source": "reservoir computing",
+      "target": "spatiotemporal",
+      "weight": 1.0,
       "kind": "cooccur"
     },
     {
@@ -4125,6 +4098,54 @@
     {
       "source": "Inhibitory-cortical-depth",
       "target": "Morphoelectric",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Bioelectricity",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Bistability",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Computational Closure",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Gap Junctions",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Ion channels",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Membrane Voltage",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Pattern Memory",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Physical Computing",
       "weight": 1.0,
       "kind": "explicit"
     },
@@ -5360,13 +5381,7 @@
     },
     {
       "source": "Adaptive-reservoir",
-      "target": "Complex Systems",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "Adaptive-reservoir",
-      "target": "Computation",
+      "target": "Optimization",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5377,14 +5392,20 @@
       "kind": "mined"
     },
     {
-      "source": "AlgebraicCanonicalNet",
-      "target": "Dynamics",
+      "source": "Adaptive-reservoir",
+      "target": "reservoir computing",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "AlgebraicCanonicalNet",
-      "target": "dynamics",
+      "target": "Excitation",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "AlgebraicCanonicalNet",
+      "target": "neural computation",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5402,7 +5423,7 @@
     },
     {
       "source": "CRX",
-      "target": "Emergence",
+      "target": "Neural Networks",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5426,19 +5447,19 @@
     },
     {
       "source": "Coast-of-Neuron",
-      "target": "coarse-graining",
+      "target": "neural computation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "Cortical-blueprint-RNN",
-      "target": "Computation",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "Cortical-blueprint-RNN",
-      "target": "Recurrence",
+      "target": "recurrence",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5450,7 +5471,7 @@
     },
     {
       "source": "IceNeuron",
-      "target": "Computation",
+      "target": "Dynamics",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5462,43 +5483,55 @@
     },
     {
       "source": "IceNeuron",
-      "target": "dynamics",
+      "target": "Spike",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "Inhibitory-cortical-depth",
-      "target": "AI",
+      "target": "Modulation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "Inhibitory-cortical-depth",
-      "target": "Bio-inspired AI",
+      "target": "bio-inspired AI",
       "weight": 0.6,
       "kind": "mined"
     },
     {
-      "source": "Inhibitory-cortical-depth",
-      "target": "bio-inspired",
+      "source": "MiddleWay-Vmem",
+      "target": "Dynamics",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Noise",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "MiddleWay-Vmem",
+      "target": "Physical Computation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "SMR-local-global",
-      "target": "Dynamics",
+      "target": "Control",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "SMR-local-global",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "SMR-local-global",
       "target": "Network",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "SMR-local-global",
-      "target": "dynamics",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5510,37 +5543,31 @@
     },
     {
       "source": "Wave-compute",
-      "target": "Wave",
+      "target": "Physical Computation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "Wave-compute",
-      "target": "coarse-graining",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "avalanche-spklfp",
-      "target": "Dynamics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "avalanche-spklfp",
       "target": "Wave",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "avalanche-spklfp",
-      "target": "dynamics",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
     {
-      "source": "betagamma-sleep",
-      "target": "Cortex",
+      "source": "avalanche-spklfp",
+      "target": "Scaling",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "avalanche-spklfp",
+      "target": "Sleep",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5552,7 +5579,13 @@
     },
     {
       "source": "betagamma-sleep",
-      "target": "Network",
+      "target": "Sleep",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "betagamma-sleep",
+      "target": "Slow-Wave",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5564,31 +5597,19 @@
     },
     {
       "source": "bioisnpired-ai",
-      "target": "adaptive",
+      "target": "Causality",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "bioisnpired-ai",
-      "target": "bio-inspired",
+      "target": "adaptive",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "catcomp",
-      "target": "Computation",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "catcomp",
-      "target": "Physical computing",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "catcomp",
-      "target": "physical computing",
+      "target": "Physical Computation",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5600,13 +5621,13 @@
     },
     {
       "source": "causal-rotor",
-      "target": "dynamics",
+      "target": "Excitation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "causal-rotor",
-      "target": "spatiotemporal",
+      "target": "Renormalization Group",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5624,7 +5645,7 @@
     },
     {
       "source": "cell-hilbert",
-      "target": "dynamics",
+      "target": "Ion channels",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5654,13 +5675,13 @@
     },
     {
       "source": "control-net",
-      "target": "adaptive",
+      "target": "Complex Systems",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "control-net",
-      "target": "spatiotemporal",
+      "target": "adaptive",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5671,32 +5692,20 @@
       "kind": "mined"
     },
     {
-      "source": "depth-coarse-graining",
-      "target": "RG flow",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "depth-coarse-graining",
-      "target": "coarse-graining",
+      "source": "dynamic-balance",
+      "target": "Excitation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "dynamic-balance",
-      "target": "Inhibition",
+      "target": "Network",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "dynamic-balance",
-      "target": "dynamics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "dynamic-balance",
-      "target": "recurrent",
+      "target": "Sleep",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5726,37 +5735,31 @@
     },
     {
       "source": "ising-ei",
-      "target": "adaptive",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "ising-ei",
-      "target": "dynamics",
+      "target": "Sleep",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "ising-ei",
-      "target": "optimization",
+      "target": "Synchrony",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "k-complex",
+      "target": "EEG",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "k-complex",
       "target": "Network",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "k-complex",
-      "target": "Wave",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "k-complex",
-      "target": "down-state",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5768,25 +5771,19 @@
     },
     {
       "source": "spatiotemporal-ei",
+      "target": "Excitation",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "spatiotemporal-ei",
       "target": "Inhibition",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "spatiotemporal-ei",
-      "target": "dynamics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "spatiotemporal-ei",
-      "target": "spatiotemporal",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "spindle-async",
-      "target": "Cortex",
+      "target": "Sleep",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5804,7 +5801,7 @@
     },
     {
       "source": "spindle-divergent",
-      "target": "Network",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5816,25 +5813,13 @@
     },
     {
       "source": "spindle-divergent",
-      "target": "thalamocortical matrix",
+      "target": "Synchrony",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "spindle-emergence",
-      "target": "Emergence",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "spindle-emergence",
-      "target": "Wave",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "spindle-emergence",
-      "target": "synchronous wave",
+      "target": "Cortex",
       "weight": 0.6,
       "kind": "mined"
     },
@@ -5851,38 +5836,20 @@
       "kind": "mined"
     },
     {
-      "source": "spindle-topo",
-      "target": "dynamics",
+      "source": "symmetry-edge",
+      "target": "Dynamics",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "symmetry-edge",
+      "target": "Excitation",
       "weight": 0.6,
       "kind": "mined"
     },
     {
       "source": "symmetry-edge",
       "target": "Inhibition",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "symmetry-edge",
-      "target": "Statistical Physics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "symmetry-edge",
-      "target": "dynamics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "unitary-lfp",
-      "target": "Dynamics",
-      "weight": 0.6,
-      "kind": "mined"
-    },
-    {
-      "source": "unitary-lfp",
-      "target": "dynamics",
       "weight": 0.6,
       "kind": "mined"
     },
