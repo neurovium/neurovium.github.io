@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://neurovium.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://neurovium.github.io/" rel="alternate" type="text/html" /><updated>2026-12-19T19:52:38+00:00</updated><id>https://neurovium.github.io/feed.xml</id><title type="html">Nima Dehghani</title><subtitle>Neuroscience researcher at MIT — NeuroPhysics, NeuroComputation, NeuroDynamics</subtitle><author><name>Nima Dehghani</name></author><entry><title type="html">A Generative Computational Calculus of Physical Complexity</title><link href="https://neurovium.github.io/posts/pblog-GCC/" rel="alternate" type="text/html" title="A Generative Computational Calculus of Physical Complexity" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-GCC</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-GCC/"><![CDATA[<p><em>Companion post to:</em><br />
-<strong>A Generative Computational Calculus of Physical Complexity</strong><br />
-Nima Dehghani<br />
-<em>arXiv</em> · 2612.27622 (2026)<br />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://neurovium.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://neurovium.github.io/" rel="alternate" type="text/html" /><updated>2026-12-19T20:21:58+00:00</updated><id>https://neurovium.github.io/feed.xml</id><title type="html">Nima Dehghani</title><subtitle>Neuroscience researcher at MIT — NeuroPhysics, NeuroComputation, NeuroDynamics</subtitle><author><name>Nima Dehghani</name></author><entry><title type="html">A Generative Computational Calculus of Physical Complexity</title><link href="https://neurovium.github.io/posts/pblog-GCC/" rel="alternate" type="text/html" title="A Generative Computational Calculus of Physical Complexity" /><published>2026-12-18T00:00:00+00:00</published><updated>2026-12-18T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-GCC</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-GCC/"><![CDATA[<p><em>Companion post to:</em> <br />
+<strong>A Generative Computational Calculus of Physical Complexity</strong> <br />
+Nima Dehghani <br />
+<em>arXiv</em> · 2612.27622 (2026) <br />
 DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550/arXiv.2612.27622</code></p>
 
 <p><em>Companion survey:</em> <a href="/papers/CRX/">Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era</a> (<a href="/posts/pblog-CRX/">blog post</a>)</p>
@@ -156,7 +156,7 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <h3 id="the-wyss-years">The Wyss years</h3>
 
-<p>During the last summer of my PhD, I attended the <em>Wyss Symposium 2012: Noise and Rhythm – Harnessing Complexity</em>, a meeting on physiological time series at a relatively newly established institution at Harvard: the Wyss Institute for Biologically Inspired Engineering.</p>
+<p>During the last summer of my PhD, I attended the <em>Wyss Symposium 2012: Noise and Rhythm – Harnessing Complexity</em>, a meeting on physiological systems at a relatively newly established institution at Harvard: the Wyss Institute for Biologically Inspired Engineering.</p>
 
 <p>One of the talks at the symposium was given by Ary Goldberger, whose work I had been reading for years. I was familiar with the extensive body of literature that had emerged from his collaborations with Gene Stanley, the renowned statistical physicist, Plamen Ivanov, C.-K. Peng, and others, as well as the work of Steve Pincus on approximate entropy.</p>
 
@@ -174,9 +174,9 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <p>I joined the Wyss as a Technology Development Fellow.</p>
 
-<p>More importantly, I was to be part of the Anticipatory Medical Devices platform, led by none other than Jim Collins. Jim had already made significant contributions to nonlinear dynamics and stochastic resonance before going on to have an even greater impact as one of the pioneers of synthetic biology.</p>
+<p>More importantly, I was to be part of the Anticipatory Systems platform, led by none other than Jim Collins. Jim had already made significant contributions to nonlinear dynamics and stochastic resonance before going on to have an even greater impact as one of the pioneers of synthetic biology.</p>
 
-<p>My direct scientific supervisor was Ary Goldberger. There was also the brilliant physicist C.-K. Peng and Madalena Costa, who, together with Ary, had introduced and demonstrated the utility of multiscale entropy (MSE) in characterizing physiological complexity.</p>
+<p>My direct scientific report was Ary Goldberger. There was also other physicists involved in the Wyss platform, including the brilliant physicist C.-K. Peng and Madalena Costa, who, together with Ary, had introduced and demonstrated the utility of multiscale entropy (MSE) in characterizing physiological complexity.</p>
 
 <p>Their pioneering 2002 paper, <a href="https://doi.org/10.1103/PhysRevLett.89.068102">Multiscale Entropy Analysis of Complex Physiologic Time Series</a>, had articulated an important distinction between randomness and complexity.</p>
 
@@ -192,9 +192,9 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <p>The trip had another motivation. I had also been working on a book on the foundations of information processing in biological systems—a book project that is now more than a decade in the making and that, over the years, increasingly acquired the flavor of my work on the foundations of physical computation. I was thinking not only about how to quantify the complexity of biological activity, but also about the relation between the organization of a physical system and its capacity to process information. These questions were very much intertwined for me even then.</p>
 
-<p>Things at the Wyss, however, did not quite unfold as I had envisioned.</p>
+<p>My plan for quantifying complexity in various states at the Wyss, however, did not quite unfold as I had envisioned.</p>
 
-<p>C.-K. had left for Asia, and the interests of the platform gradually shifted away from physiological time series toward molecular technologies and medical devices. The particular neural datasets available to me through PhysioNet also had noise-related limitations that made the MSE calculations I wanted to perform problematic.</p>
+<p>By the time I joined Wyss, C.-K. had left for Asia to start a company, and in the subsequent year, interests of the platform gradually shifted away from physiological time series toward “molecular technologies” and “medical devices”. The particular neural datasets available to me also had noise-related limitations that made the MSE calculations I wanted to perform problematic.</p>
 
 <p>Nonetheless, during those years, I continued my work on the dynamic balance of excitation and inhibition and their involvement in beta and gamma oscillations, in collaboration with Michel Le Van Quyen, my PhD advisor Alain Destexhe, and other colleagues.</p>
 
@@ -204,7 +204,7 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <h3 id="complexity-catastrophic-transitions-and-pints-of-beer">Complexity, catastrophic transitions, and pints of beer</h3>
 
-<p>I subsequently spent some time at the New England Complex Systems Institute, where I continued thinking about whether entropy and complexity measures could tell us something about catastrophic failures of dynamical systems—in my case, epileptic seizures.</p>
+<p>I subsequently spent the next year at the New England Complex Systems Institute, where I continued thinking about whether entropy and complexity measures could tell us something about catastrophic failures of dynamical systems—in my case, epileptic seizures.</p>
 
 <p>I started experimenting with various ways of combining the spatial organization of neural recordings with multiscale entropy and other complexity measures.</p>
 
@@ -228,9 +228,9 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <h3 id="the-leaf-blower">The leaf blower</h3>
 
-<p>I was walking along Broadway from Harvard toward NECSI. It was autumn in Cambridge, and the streets were covered with a beautiful tapestry of yellow, orange, red, and brown leaves.</p>
+<p>I was walking along Broadway from Harvard toward NECSI. It was a beautiful sunny autumn day in Cambridge, and my path through the Harvard Yard and Cambridge Public Library lawn were covered with a beautiful tapestry of yellow, orange, red, and brown leaves.</p>
 
-<p>Of course, as is customary in North America, this beautiful scene was accompanied by the incessant, deafening noise of those horrific inventions known as leaf blowers.</p>
+<p>Of course, as is customary here in the US, this beautiful scene was accompanied by the incessant, deafening noise of those horrific inventions known as leaf blowers.</p>
 
 <p>I have always found the practice somewhat idiotic. Here we have nature producing an extraordinarily beautiful carpet of colors, and we employ noisy machines to gather it into piles, put it into bags, transport it somewhere to be composted, and potentially buy the resulting compost to put it back where the leaves would have naturally done the job in the first place.</p>
 
@@ -262,11 +262,11 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <p>They simply did not see what I saw in them.</p>
 
-<p>Soon thereafter, Paco moved on, I joined the Physics Department at MIT, and the idea was put on the shelf.</p>
+<p>Soon thereafter, Paco moved back to Spain, I joined the Physics Department at MIT, and the idea was put on the shelf.</p>
 
 <h3 id="the-gold-i-did-not-dig-out">The gold I did not dig out</h3>
 
-<p>Around that same period, in 2015, Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli introduced an approach that would eventually become one of the foundations of modern generative AI:</p>
+<p>Around that same exact year that I was plaing with those ideas, in 2015, Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli introduced an approach that would eventually become one of the foundations of modern generative AI:</p>
 
 <p><a href="https://arxiv.org/abs/1503.03585">Deep Unsupervised Learning using Nonequilibrium Thermodynamics</a>.</p>
 
@@ -328,7 +328,7 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 
 <p>There was a spark in his eyes.</p>
 
-<p>He got it, too. Josh is a brilliant man, and there is something particularly gratifying about those moments when an idea can be communicated almost instantaneously, without having to spell out all its possible implications.</p>
+<p>He got it, too. Josh has an extremely inquisitive mind, and there is something particularly gratifying about those moments when an idea can be communicated almost instantaneously, without having to spell out all its possible implications.</p>
 
 <p>What fascinated me was not merely the existence of compression and generation as two separate computational procedures. It was the possibility of having a unified mathematical machinery in which they were complementary operations.</p>
 
@@ -436,6 +436,10 @@ DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550
 <p>CxRx was the conceptual groundwork. What remained was to construct a mathematically coherent framework that would give us coordinated measures of all three properties, rather than yet another collection of separately designed estimators.</p>
 
 <p>That is what GCC attempts to do.</p>
+
+<p><img src="/assets/img/papers/GCC_landscape.jpg" alt="The landscape of complexity measures: computational depth against practical accessibility. The classical measures lie along a diagonal band from Shannon entropy (shallow, easy) to Kolmogorov complexity and logical depth (deep, out of reach); GCC is marked by a star in the empty deep-and-accessible corner." /></p>
+
+<p><em>Figure 1. The landscape of complexity measures, from the Prelude film: computational depth against practical accessibility. The classical measures lie along a diagonal: the deeper a measure looks into structure, the harder it is to compute. GCC sits in the corner that was empty: deep, because it resolves non-Gaussian structure at every scale; accessible, because it needs only a trained model and declared assumptions.</em></p>
 
 <hr />
 
@@ -632,7 +636,7 @@ J(p_t)-J(g_t)=
 
 <p><img src="/assets/img/papers/GCC_mixture_profiles.png" alt="Regularity and excess Fisher complexity spectra for two Gaussian mixtures, and per-sample complexity in the well-separated mixture." /></p>
 
-<p><em>Figure 1. Exact-score example: a symmetric Gaussian mixture. Left: regularity (blue) and complexity density (red) as functions of SNR, for well-separated and weakly separated mixtures. Right: a per-sample excess Fisher complexity field and the underlying density.</em></p>
+<p><em>Figure 2. Exact-score example: a symmetric Gaussian mixture. Left: regularity (blue) and complexity density (red) as functions of SNR, for well-separated and weakly separated mixtures. Right: a per-sample excess Fisher complexity field and the underlying density.</em></p>
 
 <p>In the first example, a symmetric mixture of two Gaussians provides a system where we can analytically characterize the competition between within-mode uncertainty and identifying which mode generated the sample.</p>
 
@@ -644,7 +648,7 @@ J(p_t)-J(g_t)=
 
 <p><img src="/assets/img/papers/GCC_hump_learned.png" alt="Exact and learned band-limited complexity across a standardized mode-filling family, with an empirical Gaussian noise floor." /></p>
 
-<p><em>Figure 2. A learned score network reproduces the intermediate-complexity profile obtained by quadrature. The shaded region indicates the empirical noise floor from the Gaussian control.</em></p>
+<p><em>Figure 3. A learned score network reproduces the intermediate-complexity profile obtained by quadrature. The shaded region indicates the empirical noise floor from the Gaussian control.</em></p>
 
 <p>The second example begins with a single Gaussian, moves through increasingly structured mixtures of Gaussian components, and eventually approaches another Gaussian as the number of components becomes large. All distributions are standardized to unit variance; the intermediate structure therefore cannot be explained by differences in amplitude.</p>
 
@@ -696,7 +700,7 @@ J(p_t)-J(g_t)=
 
 <hr />
 
-<p><strong>The paper:</strong> <a href="https://arxiv.org/abs/2612.27622">A Generative Computational Calculus of Physical Complexity</a> · <a href="/papers/GCC/">paper room</a><br />
+<p><strong>The paper:</strong> <a href="https://arxiv.org/abs/2612.27622">A Generative Computational Calculus of Physical Complexity</a> · <a href="/papers/GCC/">paper room</a>
 <strong>Conceptual groundwork:</strong> <a href="https://arxiv.org/abs/2505.07222">Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era</a> · <a href="/posts/pblog-CRX/">blog post</a></p>]]></content><author><name>Nima Dehghani</name></author><category term="Complexity" /><category term="Diffusion Models" /><category term="Fisher Information" /><category term="Information Theory" /><category term="Statistical Physics" /><category term="Physical Computing" /><summary type="html"><![CDATA[Companion post to: A Generative Computational Calculus of Physical Complexity Nima Dehghani arXiv · 2612.27622 (2026) DOI: https://doi.org/10.48550/arXiv.2612.27622]]></summary></entry><entry><title type="html">The Middle Way: When Bioelectric Patterns Become a Computational Layer</title><link href="https://neurovium.github.io/posts/pblog-MiddleWay-Vmem/" rel="alternate" type="text/html" title="The Middle Way: When Bioelectric Patterns Become a Computational Layer" /><published>2026-12-11T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://neurovium.github.io/posts/pblog-MiddleWayVmem</id><content type="html" xml:base="https://neurovium.github.io/posts/pblog-MiddleWay-Vmem/"><![CDATA[<p><em>Companion post to:</em><br />
 <strong>The Middle Way in Cellular Information Processing: Bioelectric Patterns as a Mesoscopic Computational Layer</strong><br />
 Nima Dehghani
