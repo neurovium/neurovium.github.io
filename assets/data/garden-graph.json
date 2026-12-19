@@ -1,8 +1,8 @@
 {
   "meta": {
-    "paper_count": 33,
-    "concept_count": 207,
-    "edge_count": 564,
+    "paper_count": 34,
+    "concept_count": 209,
+    "edge_count": 580,
     "tfidf": true
   },
   "nodes": [
@@ -120,6 +120,22 @@
         "functional initialization",
         "wiring economy",
         "biological computation"
+      ]
+    },
+    {
+      "id": "GCC",
+      "kind": "paper",
+      "title": "A Generative Computational Calculus of Physical Complexity",
+      "year": 2026,
+      "url": "/papers/GCC/",
+      "wash": "--wash-teal",
+      "tags": [
+        "Complexity",
+        "Diffusion Models",
+        "Fisher Information",
+        "Information Theory",
+        "Statistical Physics",
+        "Physical Computing"
       ]
     },
     {
@@ -878,7 +894,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 3
+      "weight": 4
     },
     {
       "id": "Compositionality",
@@ -932,7 +948,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 3
     },
     {
       "id": "Cortex",
@@ -1047,6 +1063,15 @@
       "kind": "concept",
       "name": "Dendritic Morphology",
       "wash": "--wash-amber",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
+      "id": "Diffusion Models",
+      "kind": "concept",
+      "name": "Diffusion Models",
+      "wash": "--wash-plum",
       "blurb": "",
       "curated": false,
       "weight": 1
@@ -1277,6 +1302,15 @@
       "weight": 1
     },
     {
+      "id": "Fisher Information",
+      "kind": "concept",
+      "name": "Fisher Information",
+      "wash": "--wash-slate",
+      "blurb": "",
+      "curated": false,
+      "weight": 1
+    },
+    {
       "id": "FitzHugh–Nagumo Dynamics",
       "kind": "concept",
       "name": "FitzHugh–Nagumo Dynamics",
@@ -1427,7 +1461,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 4
+      "weight": 5
     },
     {
       "id": "information-bottleneck",
@@ -1688,7 +1722,7 @@
       "wash": "--wash-slate",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 7
     },
     {
       "id": "Network Motifs",
@@ -1787,7 +1821,7 @@
       "wash": "--wash-rust",
       "blurb": "",
       "curated": false,
-      "weight": 6
+      "weight": 7
     },
     {
       "id": "Non-Classical Computing",
@@ -1913,7 +1947,7 @@
       "wash": "--wash-dust",
       "blurb": "",
       "curated": false,
-      "weight": 2
+      "weight": 3
     },
     {
       "id": "Physics-Informed AI",
@@ -2318,7 +2352,7 @@
       "wash": "--wash-oxblood",
       "blurb": "",
       "curated": false,
-      "weight": 3
+      "weight": 4
     },
     {
       "id": "Structure–Function Coupling",
@@ -2514,13 +2548,13 @@
     {
       "source": "Circuits",
       "target": "Network",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
       "source": "Coarse-Graining",
       "target": "Information Theory",
-      "weight": 0.5,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
@@ -2544,7 +2578,7 @@
     {
       "source": "Complexity",
       "target": "Noise",
-      "weight": 0.2857,
+      "weight": 0.375,
       "kind": "cooccur"
     },
     {
@@ -2579,8 +2613,14 @@
     },
     {
       "source": "Control",
-      "target": "Network",
+      "target": "Information Theory",
       "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Control",
+      "target": "Network",
+      "weight": 0.4286,
       "kind": "cooccur"
     },
     {
@@ -2616,7 +2656,7 @@
     {
       "source": "Cortex",
       "target": "Network",
-      "weight": 0.2308,
+      "weight": 0.2143,
       "kind": "cooccur"
     },
     {
@@ -2640,7 +2680,7 @@
     {
       "source": "Cortex",
       "target": "Statistical Physics",
-      "weight": 0.1818,
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
@@ -2706,7 +2746,7 @@
     {
       "source": "Dynamics",
       "target": "Information Theory",
-      "weight": 0.2222,
+      "weight": 0.2,
       "kind": "cooccur"
     },
     {
@@ -2724,7 +2764,7 @@
     {
       "source": "Dynamics",
       "target": "Noise",
-      "weight": 0.1818,
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
@@ -2754,13 +2794,13 @@
     {
       "source": "EEG",
       "target": "Network",
-      "weight": 0.1667,
+      "weight": 0.1538,
       "kind": "cooccur"
     },
     {
       "source": "EEG",
       "target": "Noise",
-      "weight": 0.1667,
+      "weight": 0.1538,
       "kind": "cooccur"
     },
     {
@@ -2856,7 +2896,7 @@
     {
       "source": "Emergence",
       "target": "Information Theory",
-      "weight": 0.2857,
+      "weight": 0.25,
       "kind": "cooccur"
     },
     {
@@ -2904,7 +2944,7 @@
     {
       "source": "Excitation",
       "target": "Network",
-      "weight": 0.2,
+      "weight": 0.1818,
       "kind": "cooccur"
     },
     {
@@ -2969,14 +3009,32 @@
     },
     {
       "source": "Information Theory",
+      "target": "Network",
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Information Theory",
+      "target": "Noise",
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Information Theory",
       "target": "Renormalization Group",
-      "weight": 0.5,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
       "source": "Information Theory",
       "target": "Spatiotemporal",
-      "weight": 0.4,
+      "weight": 0.3333,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Information Theory",
+      "target": "Statistical Physics",
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
@@ -3018,13 +3076,13 @@
     {
       "source": "Ion channels",
       "target": "Noise",
-      "weight": 0.3333,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
       "source": "LFP",
       "target": "Network",
-      "weight": 0.25,
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
@@ -3042,7 +3100,7 @@
     {
       "source": "MEG",
       "target": "Noise",
-      "weight": 0.1818,
+      "weight": 0.1667,
       "kind": "cooccur"
     },
     {
@@ -3138,19 +3196,25 @@
     {
       "source": "Multiscale",
       "target": "Network",
-      "weight": 0.25,
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Network",
       "target": "Sleep",
-      "weight": 0.2143,
+      "weight": 0.2,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Network",
+      "target": "Statistical Physics",
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
       "source": "Neural Networks",
       "target": "Noise",
-      "weight": 0.3333,
+      "weight": 0.2857,
       "kind": "cooccur"
     },
     {
@@ -3161,8 +3225,20 @@
     },
     {
       "source": "Noise",
+      "target": "Physical Computing",
+      "weight": 0.25,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Noise",
       "target": "Source Localization",
-      "weight": 0.3333,
+      "weight": 0.2857,
+      "kind": "cooccur"
+    },
+    {
+      "source": "Noise",
+      "target": "Statistical Physics",
+      "weight": 0.2222,
       "kind": "cooccur"
     },
     {
@@ -3216,7 +3292,7 @@
     {
       "source": "Physical Computation",
       "target": "Physical Computing",
-      "weight": 0.5,
+      "weight": 0.4,
       "kind": "cooccur"
     },
     {
@@ -3288,7 +3364,7 @@
     {
       "source": "Sleep",
       "target": "Statistical Physics",
-      "weight": 0.1667,
+      "weight": 0.1538,
       "kind": "cooccur"
     },
     {
@@ -3978,6 +4054,42 @@
     {
       "source": "Cortical-blueprint-RNN",
       "target": "wiring economy",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Complexity",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Diffusion Models",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Fisher Information",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Information Theory",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Physical Computing",
+      "weight": 1.0,
+      "kind": "explicit"
+    },
+    {
+      "source": "GCC",
+      "target": "Statistical Physics",
       "weight": 1.0,
       "kind": "explicit"
     },
@@ -5466,6 +5578,24 @@
     {
       "source": "Cortical-blueprint-RNN",
       "target": "recurrent",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "GCC",
+      "target": "Control",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "GCC",
+      "target": "Network",
+      "weight": 0.6,
+      "kind": "mined"
+    },
+    {
+      "source": "GCC",
+      "target": "Noise",
       "weight": 0.6,
       "kind": "mined"
     },

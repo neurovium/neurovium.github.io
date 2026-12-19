@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ead7be">
+<title>A Generative Computational Calculus of Physical Complexity · Nima Dehghani</title>
+<meta name="description" content="Neuroscience researcher at MIT — NeuroPhysics, NeuroComputation, NeuroDynamics">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="/assets/css/neurovium.css?v=1797709337">
+
+<link type="application/atom+xml" rel="alternate" href="https://neurovium.github.io/feed.xml" title="Nima Dehghani" />
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>A Generative Computational Calculus of Physical Complexity | Nima Dehghani</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="A Generative Computational Calculus of Physical Complexity" />
+<meta name="author" content="Nima Dehghani" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Companion post to: A Generative Computational Calculus of Physical Complexity Nima Dehghani arXiv · 2612.27622 (2026) DOI: https://doi.org/10.48550/arXiv.2612.27622" />
+<meta name="twitter:description" property="og:description" content="Companion post to: A Generative Computational Calculus of Physical Complexity Nima Dehghani arXiv · 2612.27622 (2026) DOI: https://doi.org/10.48550/arXiv.2612.27622" />
+<link rel="canonical" href="https://neurovium.github.io/posts/pblog-GCC/" />
+<meta property="og:url" content="https://neurovium.github.io/posts/pblog-GCC/" />
+<meta property="og:site_name" content="Nima Dehghani" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-18T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-18T00:00:00+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="A Generative Computational Calculus of Physical Complexity" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Nima Dehghani"},"dateModified":"2026-12-18T00:00:00+00:00","datePublished":"2026-12-18T00:00:00+00:00","description":"Companion post to: A Generative Computational Calculus of Physical Complexity Nima Dehghani arXiv · 2612.27622 (2026) DOI: https://doi.org/10.48550/arXiv.2612.27622","headline":"A Generative Computational Calculus of Physical Complexity","mainEntityOfPage":{"@type":"WebPage","@id":"https://neurovium.github.io/posts/pblog-GCC/"},"url":"https://neurovium.github.io/posts/pblog-GCC/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+
+
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']]
+  },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="topbar__brand">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"><line x1="6" y1="20" x2="18" y2="20"/><line x1="18" y1="20" x2="26" y2="12"/><line x1="18" y1="20" x2="26" y2="28"/><line x1="26" y1="12" x2="34" y2="9"/><line x1="26" y1="12" x2="34" y2="15"/><line x1="26" y1="28" x2="34" y2="25"/><line x1="26" y1="28" x2="34" y2="31"/></g><circle cx="18" cy="20" r="2.2" fill="currentColor"/></svg>
+      Nima Dehghani
+    </a>
+    <button class="topbar__toggle" id="sidebar-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+  <div class="app">
+    
+
+<aside class="side" id="sidebar" aria-label="Primary">
+  <a class="side__brand" href="/">
+    <svg class="glyph" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none">
+        <line x1="6" y1="20" x2="18" y2="20"/><line x1="18" y1="20" x2="26" y2="12"/><line x1="18" y1="20" x2="26" y2="28"/>
+        <line x1="26" y1="12" x2="34" y2="9"/><line x1="26" y1="12" x2="34" y2="15"/>
+        <line x1="26" y1="28" x2="34" y2="25"/><line x1="26" y1="28" x2="34" y2="31"/>
+      </g>
+      <circle cx="18" cy="20" r="2.2" fill="currentColor"/>
+    </svg>
+    <span>
+      <span class="side__name">Nima Dehghani</span>
+      <span class="side__tag">@neurovium · MIT</span>
+    </span>
+  </a>
+
+  
+  
+  <nav class="side__nav" aria-label="Main navigation">
+    <a href="/about/" class="">About</a>
+    <a href="/research/" class="">Research</a>
+    <a href="/fullmetal_decade/" class="side__mark ">fullmetal_decade</a>
+    <a href="/papers/" class="">Paper Maze</a>
+    <a href="/garden/" class="">Idea Garden</a>
+
+    
+    
+    
+    <details class="side__group side__group--books" open>
+      <summary class="side__group-sum" aria-label="Books — 1 title">
+        <span class="side__group-label"><a href="/books/">Books</a></span>
+        <span class="side__group-meta">
+          <span class="side__group-count">1</span>
+          <svg class="side__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+      </summary>
+      <div class="side__subnav">
+        
+        <a href="/books/NeuroAI/" class="">NeuroAI</a>
+        
+      </div>
+    </details>
+
+    <a href="/blog/" class="">Blog</a>
+    <a href="/videos/" class="side__videos">Videos<svg class="side__film" width="15" height="11" viewBox="0 0 28 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="25" height="17" rx="2.5"/><line x1="1.5" y1="5.5" x2="26.5" y2="5.5"/><line x1="1.5" y1="14.5" x2="26.5" y2="14.5"/><g stroke-width="1.2"><line x1="5" y1="1.5" x2="5" y2="5.5"/><line x1="9.5" y1="1.5" x2="9.5" y2="5.5"/><line x1="14" y1="1.5" x2="14" y2="5.5"/><line x1="18.5" y1="1.5" x2="18.5" y2="5.5"/><line x1="23" y1="1.5" x2="23" y2="5.5"/><line x1="5" y1="14.5" x2="5" y2="18.5"/><line x1="9.5" y1="14.5" x2="9.5" y2="18.5"/><line x1="14" y1="14.5" x2="14" y2="18.5"/><line x1="18.5" y1="14.5" x2="18.5" y2="18.5"/><line x1="23" y1="14.5" x2="23" y2="18.5"/></g><path d="M12 7.6v4.8l4.2-2.4z" fill="currentColor" stroke="none"/></svg>
+</a>
+    <a href="/open-science/" class="">Open Science</a>
+
+    <details class="side__group">
+      <summary class="side__group-sum" aria-label="Reflections — 4 pages">
+        <span class="side__group-label">Reflections</span>
+        <span class="side__group-meta">
+          <span class="side__group-count">4</span>
+          <svg class="side__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+      </summary>
+      <div class="side__subnav">
+        <a href="/on-liberty/" class="">On Liberty</a>
+        <a href="/neurovium-decoded/" class="">Neurovium Decoded</a>
+        <a href="/leibnizian-dream/" class="">Leibnizian Dream</a>
+        <a href="/scientific-understanding/" class="">Scientific Understanding</a>
+      </div>
+    </details>
+  </nav>
+
+  <div class="side__social" aria-label="Social links">
+    <div class="side__social-row">
+      <a href="https://scholar.google.com/citations?user=acFMrVUAAAAJ&hl=en" title="Google Scholar" target="_blank" rel="noopener" aria-label="Google Scholar">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9zm6.82 7L12 12.72 5.18 9 12 5.28zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73z"/></svg>
+      </a>
+      <a href="mailto:nima.dehghani@mit.edu" title="Email" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/nimadehghani/" title="LinkedIn" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+    <div class="side__social-row">
+      <a href="https://github.com/neurovium" title="GitHub" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
+      <a href="https://twitter.com/neurovium" title="X" target="_blank" rel="noopener" aria-label="X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://bsky.app/profile/neurovium.bsky.social" class="is-bsky" title="Bluesky" target="_blank" rel="noopener" aria-label="Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.335 5.144c2.606 1.957 5.41 5.923 6.44 8.051.99-2.046 3.855-6.132 6.44-8.051 1.864-1.383 4.885-2.453 4.885 1.002 0 .69-.396 5.795-.629 6.624-.809 2.882-3.748 3.616-6.363 3.17 4.573.78 5.737 3.359 3.224 5.939-4.772 4.9-6.859-1.23-7.394-2.802-.534 1.572-2.622 7.702-7.394 2.802-2.513-2.58-1.349-5.16 3.224-5.939-2.615.446-5.554-.288-6.363-3.17-.233-.829-.629-5.934-.629-6.624 0-3.455 3.021-2.385 4.885-1.002z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="n4-set" aria-label="N⁴ : NeuroAI ⊃ N³">
+    <span class="n4-set__lbl">N&#8308;</span>
+    <div class="n4-set n4-set--ai">
+      <span class="n4-set__lbl">NeuroAI</span>
+      <div class="n4-set n4-set--n3">
+        <span class="n4-set__lbl">N&#179;</span>
+        <ul>
+          <li>NeuroPhysics</li>
+          <li>NeuroComputation</li>
+          <li>NeuroDynamics</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="side__foot">
+    <span>
+      <a href="https://sites.mit.edu/n3hub/" target="_blank" rel="noopener">N3HUB</a>
+      ·
+      <a href="https://compneuro.mit.edu/" target="_blank" rel="noopener">compneuro@MIT</a>
+    </span>
+  </div>
+</aside>
+
+    <main class="main">
+      <article class="paper">
+  <div class="paper__crumb">
+    <a href="/blog/">← Blog</a>
+    <span style="color:var(--muted-soft);">·</span>
+    <span>Dec 18, 2026</span>
+  </div>
+
+  <h1>A Generative Computational Calculus of Physical Complexity</h1>
+  <div class="paper__subtitle">On missed opportunities, leaf blowers, Scotch whisky, and a decade-long pursuit</div>
+  
+  <div class="paper__venue" style="margin-top:10px;">
+    <span>Complexity</span><span>Diffusion Models</span><span>Fisher Information</span><span>Information Theory</span><span>Statistical Physics</span><span>Physical Computing</span>
+  </div>
+  
+
+  
+  <div class="linkbar" style="margin-top:24px;">
+    <a href="/papers/GCC/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="20" x2="12" y2="12"/><line x1="12" y1="12" x2="21" y2="4"/><line x1="12" y1="12" x2="21" y2="12"/><line x1="12" y1="12" x2="21" y2="20"/></svg>
+      Follow this path into the Maze
+    </a>
+  </div>
+  
+
+  <section class="paper__section prose" style="margin-top:28px;">
+    <p><em>Companion post to:</em><br />
+<strong>A Generative Computational Calculus of Physical Complexity</strong><br />
+Nima Dehghani<br />
+<em>arXiv</em> · 2612.27622 (2026)<br />
+DOI: <code class="language-plaintext highlighter-rouge">https://doi.org/10.48550/arXiv.2612.27622</code></p>
+
+<p><em>Companion survey:</em> <a href="/papers/CRX/">Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era</a> (<a href="/posts/pblog-CRX/">blog post</a>)</p>
+
+<div class="citeblock">
+  <div class="citeblock__head">
+    <span class="citeblock__label">Cite this post</span>
+    <button type="button" class="citeblock__copy" data-cite-copy="">Copy</button>
+  </div>
+  <pre><code>@misc{dehghani2026GCCpost,
+  author       = {Nima Dehghani},
+  title        = {{A Generative Computational Calculus of Physical Complexity}},
+  year         = {2026},
+  howpublished = {\url{https://neurovium.science/posts/pblog-GCC/}},
+  note         = {Companion post to: A Generative Computational Calculus of Physical Complexity. arXiv (2026). arXiv:2612.27622}
+}</code></pre>
+</div>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Prelude · measuring complexity</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=xH6jpq5XmSU" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=xH6jpq5XmSU" data-video="xH6jpq5XmSU" data-title="Generative Calculus of Complexity · Prelude: Measuring Complexity" aria-label="Play video: Generative Calculus of Complexity · Prelude: Measuring Complexity">
+    <img class="video__poster" src="https://i.ytimg.com/vi/xH6jpq5XmSU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xH6jpq5XmSU/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">The Prelude: regularity, randomness and complexity as three distinct properties; the statistical, algorithmic and dynamical measures that probe each; machine learning as a computational prosthesis; and the corner, deep yet computable, that no existing measure fills.</figcaption>
+</figure>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Toolbox I · probability</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=p7D01Bo1Yfw" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=p7D01Bo1Yfw" data-video="p7D01Bo1Yfw" data-title="Generative Calculus of Complexity · Toolbox I: Probability" aria-label="Play video: Generative Calculus of Complexity · Toolbox I: Probability">
+    <img class="video__poster" src="https://i.ytimg.com/vi/p7D01Bo1Yfw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/p7D01Bo1Yfw/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">Toolbox I: random vectors, the multivariate Gaussian, the Gaussian shadow, Bayes and Tweedie, and the best guess: conditional expectation and the minimum mean-square error.</figcaption>
+</figure>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Toolbox II · information</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=kw2Yhu8fx2Q" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=kw2Yhu8fx2Q" data-video="kw2Yhu8fx2Q" data-title="Generative Calculus of Complexity · Toolbox II: Information" aria-label="Play video: Generative Calculus of Complexity · Toolbox II: Information">
+    <img class="video__poster" src="https://i.ytimg.com/vi/kw2Yhu8fx2Q/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/kw2Yhu8fx2Q/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">Toolbox II: entropy as a codelength, the KL divergence, negentropy as the distance from the Gaussian shadow, the Gaussian channel, and the I–MMSE theorem proved step by step.</figcaption>
+</figure>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · Toolbox III · diffusion &amp; score</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=tTR-kvHXKDA" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=tTR-kvHXKDA" data-video="tTR-kvHXKDA" data-title="Generative Calculus of Complexity · Toolbox III: Diffusion &amp; Score" aria-label="Play video: Generative Calculus of Complexity · Toolbox III: Diffusion &amp; Score">
+    <img class="video__poster" src="https://i.ytimg.com/vi/tTR-kvHXKDA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/tTR-kvHXKDA/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">Toolbox III: Brownian motion and Itô's calculus, the Ornstein–Uhlenbeck process, Fokker–Planck and the probability flow, the score, Fisher information, de Bruijn, and Stam.</figcaption>
+</figure>
+
+<figure class="video">
+  <div class="video__head">
+    <span class="video__kicker">Watch · The Paper · from noise to data</span>
+    <a class="video__out" href="https://www.youtube.com/watch?v=DO7ZrbAEPe4" target="_blank" rel="noopener">YouTube ↗</a>
+  </div>
+  <a class="video__frame" href="https://www.youtube.com/watch?v=DO7ZrbAEPe4" data-video="DO7ZrbAEPe4" data-title="Generative Calculus of Complexity · The Paper: From Noise to Data" aria-label="Play video: Generative Calculus of Complexity · The Paper: From Noise to Data">
+    <img class="video__poster" src="https://i.ytimg.com/vi/DO7ZrbAEPe4/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/DO7ZrbAEPe4/hqdefault.jpg'" alt="" loading="lazy" decoding="async" />
+    <span class="video__play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+    </span>
+  </a>
+  <figcaption class="video__caption">The paper itself: the two inverse arms, the three readouts, end-point vanishing, structure as the non-affinity of the score, the unification identity, and a learned network that recovers the one-humped profile.</figcaption>
+</figure>
+
+<nav class="toc" aria-label="Contents">
+  <div class="toc__kicker">Contents</div>
+
+<ul id="markdown-toc">
+  <li><a href="#how-this-paper-began" id="markdown-toc-how-this-paper-began">How this paper began</a>    <ul>
+      <li><a href="#understanding-the-operating-system-before-the-software" id="markdown-toc-understanding-the-operating-system-before-the-software">Understanding the operating system before the software</a></li>
+      <li><a href="#the-wyss-years" id="markdown-toc-the-wyss-years">The Wyss years</a></li>
+      <li><a href="#complexity-catastrophic-transitions-and-pints-of-beer" id="markdown-toc-complexity-catastrophic-transitions-and-pints-of-beer">Complexity, catastrophic transitions, and pints of beer</a></li>
+      <li><a href="#the-leaf-blower" id="markdown-toc-the-leaf-blower">The leaf blower</a></li>
+      <li><a href="#the-gold-i-did-not-dig-out" id="markdown-toc-the-gold-i-did-not-dig-out">The gold I did not dig out</a></li>
+      <li><a href="#a-glass-of-scotch-and-a-calculus-of-intelligence" id="markdown-toc-a-glass-of-scotch-and-a-calculus-of-intelligence">A glass of Scotch and a calculus of intelligence</a></li>
+      <li><a href="#the-unfinished-problem" id="markdown-toc-the-unfinished-problem">The unfinished problem</a></li>
+    </ul>
+  </li>
+  <li><a href="#from-a-taxonomy-of-complexity-to-a-computational-framework" id="markdown-toc-from-a-taxonomy-of-complexity-to-a-computational-framework">From a taxonomy of complexity to a computational framework</a></li>
+  <li><a href="#inverting-the-measurement-problem" id="markdown-toc-inverting-the-measurement-problem">Inverting the measurement problem</a></li>
+  <li><a href="#the-two-arms-of-the-generative-calculus" id="markdown-toc-the-two-arms-of-the-generative-calculus">The two arms of the generative calculus</a>    <ul>
+      <li><a href="#dissolution-from-data-to-equilibrium" id="markdown-toc-dissolution-from-data-to-equilibrium">Dissolution: from data to equilibrium</a></li>
+      <li><a href="#reconstruction-from-equilibrium-to-data" id="markdown-toc-reconstruction-from-equilibrium-to-data">Reconstruction: from equilibrium to data</a></li>
+    </ul>
+  </li>
+  <li><a href="#three-coordinated-functionals" id="markdown-toc-three-coordinated-functionals">Three coordinated functionals</a>    <ul>
+      <li><a href="#randomness-codelength" id="markdown-toc-randomness-codelength">Randomness: codelength</a></li>
+      <li><a href="#regularity-a-spectrum-of-information-across-resolutions" id="markdown-toc-regularity-a-spectrum-of-information-across-resolutions">Regularity: a spectrum of information across resolutions</a></li>
+      <li><a href="#complexity-excess-fisher-information" id="markdown-toc-complexity-excess-fisher-information">Complexity: excess Fisher information</a></li>
+    </ul>
+  </li>
+  <li><a href="#the-gaussian-shadow-and-the-geometry-of-complexity" id="markdown-toc-the-gaussian-shadow-and-the-geometry-of-complexity">The Gaussian shadow and the geometry of complexity</a></li>
+  <li><a href="#a-fundamental-identity-and-a-spectroscopy-of-complexity" id="markdown-toc-a-fundamental-identity-and-a-spectroscopy-of-complexity">A fundamental identity and a spectroscopy of complexity</a></li>
+  <li><a href="#what-the-calculus-reveals" id="markdown-toc-what-the-calculus-reveals">What the calculus reveals</a>    <ul>
+      <li><a href="#resolving-structure-in-a-gaussian-mixture" id="markdown-toc-resolving-structure-in-a-gaussian-mixture">Resolving structure in a Gaussian mixture</a></li>
+      <li><a href="#can-a-neural-network-recover-the-complexity-profile" id="markdown-toc-can-a-neural-network-recover-the-complexity-profile">Can a neural network recover the complexity profile?</a></li>
+    </ul>
+  </li>
+  <li><a href="#why-a-calculus-rather-than-another-complexity-measure" id="markdown-toc-why-a-calculus-rather-than-another-complexity-measure">Why a calculus rather than another complexity measure?</a></li>
+  <li><a href="#from-physiological-complexity-to-the-foundations-of-physical-complexity" id="markdown-toc-from-physiological-complexity-to-the-foundations-of-physical-complexity">From physiological complexity to the foundations of physical complexity</a></li>
+</ul>
+
+</nav>
+
+<hr />
+
+<h2 id="how-this-paper-began">How this paper began</h2>
+
+<p>Some of my papers have a long history in the making. This is one of those.</p>
+
+<p>The origins of this paper go back more than a decade, to my years at the Wyss Institute for Biologically Inspired Engineering at Harvard and the New England Complex Systems Institute (NECSI).</p>
+
+<h3 id="understanding-the-operating-system-before-the-software">Understanding the operating system before the software</h3>
+
+<p>During my PhD, I had worked extensively on self-organized criticality, neuronal avalanches, scaling and power laws in electromagnetic measurements of brain activity, and the multiscale spatiotemporal dynamics of neuronal excitation and inhibition.</p>
+
+<p>What I wanted to do next was to dig deeper into the complexity of neural activity and understand how it changes across different physiological and pathological states.</p>
+
+<p>To me, what mattered was understanding the <strong>operating system</strong>.</p>
+
+<p>Much of systems and computational neuroscience was—and to a considerable extent still is—organized around tasks. Experiments are designed to interrogate a particular behavior, cognitive function, or computational operation.</p>
+
+<p>My worldview was somewhat different. I wanted to understand the organizing principles of neural activity that give rise to the different operational regimes of the brain. Once we understood something about these principles, and something about the bits and parts of the machinery—the cell types, their interactions, and their connectivity—it would become much more meaningful to investigate the software that the system was running.</p>
+
+<p>In other words, before asking what the brain computes, I wanted to understand the kind of system that makes those computations possible.</p>
+
+<p>Complexity, to me, was one possible window into that operating system.</p>
+
+<h3 id="the-wyss-years">The Wyss years</h3>
+
+<p>During the last summer of my PhD, I attended a symposium on physiological time series at a relatively newly established institution at Harvard: the Wyss Institute for Biologically Inspired Engineering.</p>
+
+<p>The symposium was organized by Ary Goldberger, whose work I had been reading for years. I was familiar with the extensive body of literature that had emerged from his collaborations with Gene Stanley, the renowned statistical physicist, Plamen Ivanov, C.-K. Peng, and others, as well as the work of Steve Pincus on approximate entropy.</p>
+
+<p>Ary, a cardiologist by training, had a remarkable knack for working with physicists. He had also been instrumental in establishing <a href="https://physionet.org/">PhysioNet</a>, which, at the time, was <em>the</em> repository for physiological time series.</p>
+
+<p>After the symposium, I had a conversation with him. He was friendly, courteous, and enthusiastic about the questions I was pursuing. He suggested that I join the Wyss Institute, where he and Jim Collins were involved in a technology development platform dealing with physiological signals and anticipatory medical technologies. They were looking for people with precisely my kind of background.</p>
+
+<p>I was looking for an independent fellowship after my PhD, and the Wyss seemed like an extraordinary place to pursue one.</p>
+
+<p>The institute had a rather interesting organizational structure. It drew faculty from across Harvard and its affiliated institutions, bringing together some remarkable scientists: the chemist George Whitesides, the geneticist George Church, the mathematician L. Mahadevan, and many others.</p>
+
+<p>The institute was led by Don Ingber, known for his pioneering work on cellular tensegrity and organs-on-chips. Its administrative director, Ayis Antoniou, was himself a theoretical physicist from the University of Chicago, of the Kadanoff intellectual lineage, who effectively occupied a CEO-like role in the institute’s unusual organizational structure.</p>
+
+<p>The concentration of extraordinary scientists, the interdisciplinary environment, and the freedom that the fellowship offered to pursue some of my crazier scientific plans made the decision a no-brainer.</p>
+
+<p>I joined the Wyss as a Technology Development Fellow.</p>
+
+<p>More importantly, I was to be part of the Anticipatory Medical Devices platform, led by none other than Jim Collins. Jim had already made significant contributions to nonlinear dynamics and stochastic resonance before going on to have an even greater impact as one of the pioneers of synthetic biology.</p>
+
+<p>My direct scientific supervisor was Ary Goldberger. There was also the brilliant physicist C.-K. Peng and Madalena Costa, who, together with Ary, had introduced and demonstrated the utility of multiscale entropy (MSE) in characterizing physiological complexity.</p>
+
+<p>Their pioneering 2002 paper, <a href="https://doi.org/10.1103/PhysRevLett.89.068102">Multiscale Entropy Analysis of Complex Physiologic Time Series</a>, had articulated an important distinction between randomness and complexity.</p>
+
+<p>A completely random signal may have high entropy, yet possess little meaningful organization. A complex physiological system, by contrast, exhibits structure across multiple scales.</p>
+
+<p>This distinction was central to what I wanted to understand.</p>
+
+<p>My plan was to adapt multiscale entropy and related methodologies to the multiscale measurements that we had in neuroscience. I was particularly interested in whether changes in the dynamics of excitation and inhibition, and in the complexity of their collective activity, could serve as early-warning indicators of catastrophic transitions such as epileptic seizures.</p>
+
+<p>Multiscale sample entropy was a natural starting point, but I was also reading extensively about virtually every quantifiable notion of complexity I could get my hands on.</p>
+
+<p>One of the people I particularly wanted to meet during those years was Jim Crutchfield. I took a trip to UC Davis to visit him in his lab and discuss complexity measures and his work on computational mechanics. What appealed to me about computational mechanics was its emphasis on the structure of the process generating the observations. The idea that statistical complexity could be characterized through the information retained in a minimal sufficient predictive representation of a stochastic process was quite different from simply calculating an entropy on its output (see Crutchfield and Young’s <a href="https://doi.org/10.1103/PhysRevLett.63.105">Inferring statistical complexity</a>, and Jim’s later <a href="https://doi.org/10.1038/nphys2190">Between order and chaos</a>).</p>
+
+<p>The trip had another motivation. I had also been working on a book on the foundations of information processing in biological systems—a book project that is now more than a decade in the making and that, over the years, increasingly acquired the flavor of my work on the foundations of physical computation. I was thinking not only about how to quantify the complexity of biological activity, but also about the relation between the organization of a physical system and its capacity to process information. These questions were very much intertwined for me even then.</p>
+
+<p>Things at the Wyss, however, did not quite unfold as I had envisioned.</p>
+
+<p>C.-K. had left for Asia, and the interests of the platform gradually shifted away from physiological time series toward molecular technologies and medical devices. The particular neural datasets available to me through PhysioNet also had noise-related limitations that made the MSE calculations I wanted to perform problematic.</p>
+
+<p>Nonetheless, during those years, I continued my work on the dynamic balance of excitation and inhibition and their involvement in beta and gamma oscillations, in collaboration with Michel Le Van Quyen, my PhD advisor Alain Destexhe, and other colleagues.</p>
+
+<p>That work led to some papers that I remain quite fond of.</p>
+
+<p>But the itch to measure complexity had not gone away.</p>
+
+<h3 id="complexity-catastrophic-transitions-and-pints-of-beer">Complexity, catastrophic transitions, and pints of beer</h3>
+
+<p>I subsequently spent some time at the New England Complex Systems Institute, where I continued thinking about whether entropy and complexity measures could tell us something about catastrophic failures of dynamical systems—in my case, epileptic seizures.</p>
+
+<p>I started experimenting with various ways of combining the spatial organization of neural recordings with multiscale entropy and other complexity measures.</p>
+
+<p>The fundamental problem was that neural activity was neither merely a time series nor a collection of independent time series. It was a spatiotemporally organized phenomenon, and much of its structure resided in the relationships among the recorded signals.</p>
+
+<p>Simply calculating entropy independently for each channel seemed to miss much of what I was after.</p>
+
+<p>Many of my attempts led to dead ends. Every complexity measure seemed to come with its own limitations, assumptions, and peculiarities.</p>
+
+<p>At NECSI, I had a Spanish colleague and friend, Francisco Prieto-Castrillo. Paco was a theoretical physicist, and he gradually became interested in the problem through our numerous conversations, many of which took place over the weekly pints of beer we shared at Shay’s in Harvard Square.</p>
+
+<p>Together, we started playing around with a few ideas.</p>
+
+<p>One of them involved adapting Kohonen self-organizing maps to multichannel neural recordings. We trained these maps to organize signals from electrocorticographic recordings and two-dimensional multielectrode grids, such as Utah arrays, into different groups. We then examined fluctuations in sample entropy associated with those groupings.</p>
+
+<p>Some interesting results emerged from these experiments.</p>
+
+<p>But I was still dissatisfied. I felt that we were imposing a representation on the data and then attempting to quantify complexity within that representation, without having a particularly principled account of what the resulting quantity actually meant.</p>
+
+<p>And then, one autumn day, a rather unlikely source of inspiration presented itself.</p>
+
+<h3 id="the-leaf-blower">The leaf blower</h3>
+
+<p>I was walking along Broadway from Harvard toward NECSI. It was autumn in Cambridge, and the streets were covered with a beautiful tapestry of yellow, orange, red, and brown leaves.</p>
+
+<p>Of course, as is customary in North America, this beautiful scene was accompanied by the incessant, deafening noise of those horrific inventions known as leaf blowers.</p>
+
+<p>I have always found the practice somewhat idiotic. Here we have nature producing an extraordinarily beautiful carpet of colors, and we employ noisy machines to gather it into piles, put it into bags, transport it somewhere to be composted, and potentially buy the resulting compost to put it back where the leaves would have naturally done the job in the first place.</p>
+
+<p>All in the service of having a green lawn.</p>
+
+<p>As I was walking, increasingly annoyed by the noise, I began amusing myself with the idea of inventing an <em>anti-leaf blower</em>—a machine that would redistribute all the leaves that the leaf blowers had collected.</p>
+
+<p>I was kicking some of the leaves around when an idea suddenly popped into my mind.</p>
+
+<p><strong>Instead of trying to organize the time series into a meaningful representation, what if I systematically pushed them toward noise?</strong></p>
+
+<p>Rather than attempting to extract structure directly, what if I gradually destroyed it and examined the process through which it disappeared?</p>
+
+<p>Perhaps the way in which structure is lost could tell us something about the structure itself.</p>
+
+<p>By the time I reached the office, I was sufficiently excited about the idea to discuss it with Paco and start writing a program.</p>
+
+<p>After about a week of tweaking this and that, I began obtaining some rather intriguing results.</p>
+
+<p>In the neural recordings I was examining, the metric showed a pronounced change in the window leading up to a seizure, followed by what appeared to be a reset after the event.</p>
+
+<p>This was really cool.</p>
+
+<p>What excited me was the possibility that, instead of detecting a seizure as an event, one might detect a reorganization of the system’s underlying dynamics before the catastrophic transition itself.</p>
+
+<p>I put these preliminary results together, along with several other ideas, and submitted a proposal to the National Science Foundation.</p>
+
+<p>Unfortunately, the reviewers were considerably less delighted by the ideas than I was.</p>
+
+<p>They simply did not see what I saw in them.</p>
+
+<p>Soon thereafter, Paco moved on, I joined the Physics Department at MIT, and the idea was put on the shelf.</p>
+
+<h3 id="the-gold-i-did-not-dig-out">The gold I did not dig out</h3>
+
+<p>Around that same period, in 2015, Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli introduced an approach that would eventually become one of the foundations of modern generative AI:</p>
+
+<p><a href="https://arxiv.org/abs/1503.03585">Deep Unsupervised Learning using Nonequilibrium Thermodynamics</a>.</p>
+
+<p>When I read that paper, it dawned on me how spectacularly I had missed an opportunity.</p>
+
+<p>Their idea was to gradually destroy structure in a data distribution through a diffusion process and then learn a reverse process capable of reconstructing that structure.</p>
+
+<p>There was an obvious conceptual kinship with what I had been playing around with.</p>
+
+<p>But they were asking a fundamentally different question. Their objective was generative modeling: learning how to produce samples from complicated data distributions. Mine had been to quantify changes in the organization of a dynamical system by examining its progression toward noise.</p>
+
+<p>I had chosen a rather difficult empirical problem—forecasting a catastrophic transition in a high-dimensional biological system—and had not completed what I had started.</p>
+
+<p>More importantly, I had failed to pursue the much broader mathematical and computational possibilities inherent in the idea.</p>
+
+<p>This is not to suggest that I had independently developed a diffusion generative model. I had not. The missed opportunity was recognizing that the conceptual operation I was experimenting with had a significance far beyond the particular problem for which I had devised it.</p>
+
+<p>The unfavorable reception of the proposal and the circumstances surrounding my and Paco’s departures certainly contributed to the project being shelved. But the larger intellectual failure was mine: I had not sufficiently abstracted the idea from its application.</p>
+
+<p>I remember telling a friend around that time that there is a peculiar danger in choosing hard scientific problems.</p>
+
+<p>Sometimes, you become so occupied with digging that you fail to notice the gold you have already uncovered.</p>
+
+<h3 id="a-glass-of-scotch-and-a-calculus-of-intelligence">A glass of Scotch and a calculus of intelligence</h3>
+
+<p>Fast-forward a few years.</p>
+
+<p>After leaving MIT to join Mike Levin and work on questions of biological computation and pattern formation, Mike and I attended a summit on intelligence in St Andrews, Scotland.</p>
+
+<p>St Andrews was absolutely beautiful. I was particularly fond of these rather extraordinary stairways that seemed to lead toward the sky.</p>
+
+<figure class="gallery gallery--one reveal" data-gallery="gcc-stairway">
+  <div class="gallery__grid"><a class="gallery__cell" href="/assets/img/papers/GCC/web/stairways-to-heaven.jpg" data-gallery-item="gcc-stairway" data-caption="" aria-label="Open image 1 of 1 full size"><img src="/assets/img/papers/GCC/thumb/stairways-to-heaven.jpg" alt="A path of stone steps climbing a grassy hill toward an overcast sky in St Andrews — 1" loading="lazy" decoding="async" />
+        <span class="gallery__coord">01</span>
+      </a></div>
+  <figcaption class="gallery__note">I think I have found the “Stairway to Heaven.” No lady was buying it; it was free, it was made of stone, and it was in St Andrews.</figcaption>
+</figure>
+
+<p>At one of the conference dinners, I happened to be seated at the same round table as Jonathan Cohen from Princeton and Josh Tenenbaum, whom I had known from MIT.</p>
+
+<p>Naturally, we were discussing intelligence, the central theme of the summit, when our conversation converged on the idea of compression as an essential aspect of intelligence.</p>
+
+<p>It was one of those wonderful moments in scientific conversations when several minds seem to click in an almost telepathic fashion.</p>
+
+<p>Compression was not simply a matter of reducing the number of bits needed to describe something. It was about identifying regularities, extracting structure, and arriving at representations that capture something essential about the world.</p>
+
+<p>But intelligence also requires the ability to go in the other direction: to unfold a compressed representation into a rich realization, to generate possibilities, and to reconstruct or imagine worlds that are not immediately present.</p>
+
+<p>As I was enjoying the smell and taste of a rather nice glass of Scotch, served in this beautiful little glass, I turned to Josh and said something along these lines:</p>
+
+<p><em>All we need is a mathematical tool that allows us to go back and forth between these operations, just as differentiation and integration allow us to go back and forth in calculus.</em></p>
+
+<figure class="gallery gallery--one reveal" data-gallery="gcc-glass">
+  <div class="gallery__grid"><a class="gallery__cell" href="/assets/img/papers/GCC/web/glass.jpg" data-gallery-item="gcc-glass" data-caption="" aria-label="Open image 1 of 1 full size"><img src="/assets/img/papers/GCC/thumb/glass.jpg" alt="A tulip glass of Scotch from the Diverse Intelligences Summer Institute, in front of the volumes of Foundational Papers in Complexity Science — 1" loading="lazy" decoding="async" />
+        <span class="gallery__coord">01</span>
+      </a></div>
+  <figcaption class="gallery__note">Sláinte. I raise my glass to the Foundational Papers in Complexity Science on the shelf behind it, with a paper that, I hope, settles one of their founding puzzles: a complexity that is deep and still computable.</figcaption>
+</figure>
+
+<p>There was a spark in his eyes.</p>
+
+<p>He got it, too. Josh is a brilliant man, and there is something particularly gratifying about those moments when an idea can be communicated almost instantaneously, without having to spell out all its possible implications.</p>
+
+<p>What fascinated me was not merely the existence of compression and generation as two separate computational procedures. It was the possibility of having a unified mathematical machinery in which they were complementary operations.</p>
+
+<p>A calculus.</p>
+
+<p>After the conference ended, I shared a wonderfully old-fashioned British-looking cab with Rajesh Rao and Jon Cohen on our way to Edinburgh.</p>
+
+<p>We had various conversations as we passed through the Scottish countryside. But one thing from the dinner the previous evening would not leave my mind: the idea of a calculus.</p>
+
+<p>As I looked at the farms and pastures through the window, my thoughts kept returning to that unfinished project from my Cambridge years.</p>
+
+<p>Perhaps the process of dissolving structure into noise was only one half of something much more interesting.</p>
+
+<h3 id="the-unfinished-problem">The unfinished problem</h3>
+
+<p>Over the ensuing years, I repeatedly tried my hand at formulating this idea.</p>
+
+<p>I approached it from different directions, experimented with different mathematical objects, and tried to reconcile different notions of complexity.</p>
+
+<p>Almost every year, I would return to the problem. And almost every year, something would not quite work, or another scientific undertaking would demand my attention, and the idea would once again be put aside.</p>
+
+<p>Eventually, the breakthrough came through a rather mundane circumstance.</p>
+
+<p>I was working with one of my students on calculating multiscale entropy across anesthesia and sleep states, using laminar electrophysiological recordings from different layers of the cerebral cortex.</p>
+
+<p>I was explaining how to perform some surrogate analyses when I noticed that she had misunderstood part of the methodology. I decided that the easiest way to clarify the issue was to write the code myself.</p>
+
+<p>So there I was, once again generating surrogate time series and examining what happened to different statistical properties under various randomization procedures.</p>
+
+<p>And then it clicked.</p>
+
+<p>The idea of using a <strong>Gaussian shadow</strong> and constructing a complexity functional around the relationship between the original data and its shadow suddenly came together in my mind.</p>
+
+<p>Instead of comparing a complicated dataset with some arbitrary realization of white noise, one could compare it with a Gaussian distribution that preserves its first two moments.</p>
+
+<p>The Gaussian shadow would retain the mean and covariance structure of the data, but not its higher-order, non-Gaussian organization.</p>
+
+<p>Both the data distribution and its shadow could then undergo the same controlled process of dissolution into noise.</p>
+
+<p>The question was no longer merely how much structure disappeared.</p>
+
+<p>It was how differently the structure of the data disappeared relative to the disappearance of structure in its Gaussian shadow.</p>
+
+<p>And if the dissolution process had a corresponding reconstruction process, perhaps one could also characterize the work involved in recovering that excess structure.</p>
+
+<p>For the first time, I could see how the old idea from Broadway, the conversation in Scotland, and the methodological frustrations of my earlier complexity calculations might fit within the same mathematical framework.</p>
+
+<h2 id="from-a-taxonomy-of-complexity-to-a-computational-framework">From a taxonomy of complexity to a computational framework</h2>
+
+<p>Before pushing the mathematics further, I decided that I needed to take a step back and systematically examine the intellectual landscape of complexity science.</p>
+
+<p>Over the decades, an extraordinary number of measures had been proposed to quantify complexity, regularity, randomness, information, predictability, and organization. Yet the field remained fragmented. I wanted to understand not only what these approaches had accomplished, but also the sources of their limitations. Once you understand why previous approaches fail under particular circumstances, you are less likely to repeat the same mistakes under a different mathematical guise.</p>
+
+<p>What began as a survey to guide my own thinking eventually became a paper in its own right:</p>
+
+<p><strong><a href="https://arxiv.org/abs/2505.07222">Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era</a></strong> (CxRx).</p>
+
+<p>The central idea of the survey is that regularity, randomness, and complexity should be treated as three distinct, although interrelated, properties:</p>
+
+<ul>
+  <li><strong>Regularity:</strong> predictability and compressibility arising from rules, symmetry, or statistical dependencies.</li>
+  <li><strong>Randomness:</strong> uncertainty or irreducibility with respect to a specified description.</li>
+  <li><strong>Complexity:</strong> the nontrivial organization that cannot be characterized adequately by randomness or simple regularity alone.</li>
+</ul>
+
+<p>A perfectly periodic signal is highly regular but need not be complex. Independent noise may be highly entropic and difficult to compress losslessly, but that does not make it structurally complex. A correlated stochastic process may exhibit both uncertainty and considerable regularity. Neither a scalar entropy nor a single axis running from order to disorder can adequately distinguish these cases.</p>
+
+<p>CxRx organizes existing measures into three broad families and places them in a conceptual regularity–randomness–complexity landscape.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Family</th>
+      <th>Representative measures</th>
+      <th>What they principally probe</th>
+      <th>Practical limitation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Statistical</td>
+      <td>Shannon, Rényi and Tsallis entropies; approximate, sample and permutation entropy; multiscale entropy</td>
+      <td>Uncertainty, recurrence or pattern irregularity, including changes under coarse-graining</td>
+      <td>Estimates depend on sampling, representation, parameters and scale; entropy alone does not isolate structural complexity</td>
+    </tr>
+    <tr>
+      <td>Algorithmic and structural</td>
+      <td>Kolmogorov complexity, logical depth, effective complexity, sophistication, statistical complexity</td>
+      <td>Description length, the organization of regularities, generative history or the information retained in predictive states</td>
+      <td>Several algorithmic measures are formally uncomputable; statistical complexity requires inference of predictive structure</td>
+    </tr>
+    <tr>
+      <td>Dynamical information</td>
+      <td>Entropy rate, transfer entropy, active information storage, information modification</td>
+      <td>The production, storage and transfer of information, and the synergistic combination of information sources in evolving systems</td>
+      <td>Temporal representation, conditioning, estimator bias and data requirements</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The second classification in the survey concerns <strong>computational depth versus practical accessibility</strong>. Shannon entropy of a known finite distribution is directly computable, although its estimation from data is a separate problem. Predictive and dynamical measures require increasingly elaborate inference; meanwhile the shortest-description length of Kolmogorov complexity and the generation history invoked by Bennett’s logical depth are not generally computable.</p>
+
+<p>Modern machine learning offers a different point of entry. Autoencoders, variational models, normalizing flows, latent dynamical models and symbolic regression can operationalize aspects of compression, density estimation, predictability, and rule discovery. They do not thereby compute the uncomputable measures they resemble. Rather, they make certain <em>operations</em> motivated by classical complexity theory accessible through explicit model classes and learning objectives.</p>
+
+<p>CxRx was the conceptual groundwork. What remained was to construct a mathematically coherent framework that would give us coordinated measures of all three properties, rather than yet another collection of separately designed estimators.</p>
+
+<p>That is what GCC attempts to do.</p>
+
+<hr />
+
+<h2 id="inverting-the-measurement-problem">Inverting the measurement problem</h2>
+
+<p>The conventional approach to complexity begins with data and asks what functional we can evaluate on those data. Depending on the quantity of interest, we might partition a state space, count recurrence patterns, estimate transition probabilities, or apply a compression algorithm.</p>
+
+<p>The trouble is not that these operations are uninformative. It is that each embeds a particular choice of representation, model and resolution, and the resulting quantities are not necessarily commensurable.</p>
+
+<p>GCC inverts the problem:</p>
+
+<blockquote>
+  <p>Instead of asking for a static measure of the complexity of a dataset, ask how much dynamical effort is required to assemble its statistical structure from a structureless equilibrium.</p>
+</blockquote>
+
+<p>This shifts the emphasis from measuring an object to examining the process by which its organization is dissolved and reconstructed. Score-based diffusion models supply an operational means of making that process accessible. Their significance here is not their ability to generate images or other synthetic data per se. It is that they provide a family of transformations between a complicated empirical distribution and a simple Gaussian reference, together with a field that determines how to reverse those transformations in distribution.</p>
+
+<p>Once we have that field, the generative model can be used not merely as a generator, but as a mathematical instrument for investigating data.</p>
+
+<h2 id="the-two-arms-of-the-generative-calculus">The two arms of the generative calculus</h2>
+
+<p>Let the observations be $x_0$ drawn from a probability law $p_0$ in $\mathbb{R}^d$. We begin by assuming finite second moments.</p>
+
+<h3 id="dissolution-from-data-to-equilibrium">Dissolution: from data to equilibrium</h3>
+
+<p>The forward arm is a variance-preserving Ornstein–Uhlenbeck diffusion,</p>
+
+\[dx_t=-\frac{1}{2}\beta(t)x_t\,dt+\sqrt{\beta(t)}\,dW_t.\]
+
+<p>At any noise level, a sample has the representation</p>
+
+\[x_t=\alpha_t x_0+\sigma_t\varepsilon,
+\qquad \varepsilon\sim\mathcal{N}(0,I_d),
+\qquad \alpha_t^2+\sigma_t^2=1.\]
+
+<p>The evolution of the marginal law $p_t$ is governed by the Fokker–Planck equation. In the complete-noising limit the distribution relaxes to the standard Gaussian equilibrium; with a finite schedule the terminal distribution is only approximately Gaussian.</p>
+
+<p>The diffusion is more than a mechanism for adding noise. It defines a continuous, ordered family of stochastic coarse-grainings. To see this, rescale the observation and introduce a signal-to-noise ratio (SNR):</p>
+
+\[y_\gamma=\sqrt{\gamma}\,x_0+\varepsilon,
+\qquad \gamma=\frac{\alpha_t^2}{\sigma_t^2}.\]
+
+<p>The SNR is the natural, schedule-independent coordinate of the calculus. At high SNR, fine distinctions in the data can be resolved; at low SNR, information about the original sample is progressively lost. The data-processing inequality guarantees that information about $x_0$ cannot increase along forward diffusion.</p>
+
+<p>Instead of deciding on a single arbitrary coarse-graining, we can examine a continuum of resolutions. Here resolution is defined by SNR; it is not automatically a physical spatial or temporal scale.</p>
+
+<h3 id="reconstruction-from-equilibrium-to-data">Reconstruction: from equilibrium to data</h3>
+
+<p>The key to going in the opposite direction is the <em>score field</em>,</p>
+
+\[s(x,t)=\nabla_x\log p_t(x).\]
+
+<p>This field determines a reverse-time stochastic process that recovers the data law when the score is exact. A corresponding deterministic probability-flow ordinary differential equation (ODE) is</p>
+
+\[\frac{dx_t}{dt}=v(x_t,t)
+=-\frac{\beta(t)}{2}\big[x_t+s(x_t,t)\big].\]
+
+<p>The deterministic flow has the same evolving marginals as the diffusion. At finite, positive-noise times and under appropriate regularity conditions, its flow maps are invertible. The fully noised or singular endpoints require limiting interpretations. Importantly, reversing the stochastic diffusion recovers the <em>distribution</em>, not the particular sample whose identity was lost to noise.</p>
+
+<p>These results make dissolution and reconstruction complementary mathematical operations. A neural network trained by denoising score matching supplies an estimate of the score field, making the framework operational for empirical distributions.</p>
+
+<p>This is the analogy with differentiation and integration that I had been seeking in Scotland. The analogy lies not in equating diffusion with ordinary differentiation, but in having a pair of complementary operations from whose composition a family of analytical tools can be constructed.</p>
+
+<h2 id="three-coordinated-functionals">Three coordinated functionals</h2>
+
+<p>From a single score field we obtain quantities along the three axes identified in CxRx.</p>
+
+<h3 id="randomness-codelength">Randomness: codelength</h3>
+
+<p>For a learned density $p_\theta$, the model-based ideal codelength per dimension is</p>
+
+\[\mathcal{L}(x_0)=-\frac{1}{d}\log_2 p_\theta(x_0).\]
+
+<p>The probability-flow ODE permits the log density to be evaluated through a change-of-variables integral along the flow. For continuous data, actual coding rates require a quantization convention.</p>
+
+<p>This is the randomness axis: it retains the information-theoretic distinction between expected description length and structural complexity. A source can be difficult to encode because it has high disorder, without possessing intricate organization.</p>
+
+<h3 id="regularity-a-spectrum-of-information-across-resolutions">Regularity: a spectrum of information across resolutions</h3>
+
+<p>The score also provides the optimal denoiser through Tweedie’s formula:</p>
+
+\[\widehat{x}_0(x_t,t)
+=\mathbb{E}[x_0\mid x_t]
+=\frac{x_t+\sigma_t^2 s(x_t,t)}{\alpha_t}.\]
+
+<p>A remarkable information-estimation relation, the I–MMSE identity, connects mutual information to the minimum mean-square error (MMSE) of reconstructing the clean sample:</p>
+
+\[\rho_p(\gamma)
+=\frac{d}{d\gamma}I(x_0;y_\gamma)
+=\frac{1}{2}\operatorname{mmse}_p(\gamma).\]
+
+<p>With natural logarithms, integrating $\rho_p$ over an SNR interval gives the number of nats of additional mutual information resolved within that interval. This is the regularity spectrum of the calculus: it describes the distribution of recoverable information across resolution, rather than collapsing it into one number.</p>
+
+<p>But the spectrum also counts information attributable to Gaussian covariance structure. To isolate structure beyond the first two moments, we need a reference.</p>
+
+<h3 id="complexity-excess-fisher-information">Complexity: excess Fisher information</h3>
+
+<p>Define the Gaussian shadow of the data distribution,</p>
+
+\[g_0=\mathcal{N}(m_0,\Sigma_0),\]
+
+<p>where $m_0$ and $\Sigma_0$ are the data’s mean and covariance. The shadow evolves under the same diffusion as $p_0$, so at every noise level</p>
+
+\[g_t=\mathcal{N}(\alpha_t m_0,
+\alpha_t^2\Sigma_0+\sigma_t^2 I_d).\]
+
+<p>Writing Fisher information as</p>
+
+\[J(p)=\mathbb{E}_{x\sim p}\big\|\nabla_x\log p(x)\big\|^2,\]
+
+<p>we define the complexity functional in the complete-noising limit,</p>
+
+\[\boxed{
+\mathcal{C}_F=\frac{1}{2}\int_0^1\beta(t)
+\big[J(p_t)-J(g_t)\big]\,dt.
+}\]
+
+<p>The subtraction is essential. It separates the effort associated with non-Gaussian organization from the effort attributable to the mean and covariance of the data. A Gaussian reference with exactly the same first two moments is not an arbitrary comparison with white noise. It is the distribution that retains that explicitly specified portion of the structure.</p>
+
+<h2 id="the-gaussian-shadow-and-the-geometry-of-complexity">The Gaussian shadow and the geometry of complexity</h2>
+
+<p>One of the most satisfying results of the paper is a geometric interpretation of the difference in Fisher information. The score of the Gaussian shadow is affine:</p>
+
+\[s_{g_t}(x)=-\Sigma_t^{-1}(x-m_t).\]
+
+<p>In the Hilbert space of vector fields square-integrable with respect to $p_t$, this is not just <em>an</em> affine approximation to the data’s score. It is its best affine approximation, in the sense of orthogonal projection. Consequently,</p>
+
+\[\boxed{
+J(p_t)-J(g_t)=
+\mathbb{E}_{p_t}\big\|s(x_t,t)-s_{g_t}(x_t)\big\|^2.
+}\]
+
+<p>The excess Fisher information is always nonnegative. It vanishes when the score is affine and is positive when the score contains a non-affine component.</p>
+
+<p><strong>In this precise, reference-relative sense, structure is the non-affinity of the score field.</strong></p>
+
+<p>The probability-flow interpretation is equally illuminating. If $v_g$ is the reconstruction velocity associated with the Gaussian shadow, then</p>
+
+\[\mathcal{C}_F=
+\int_0^1\frac{2}{\beta(t)}
+\mathbb{E}_{p_t}\|v-v_g\|^2\,dt.\]
+
+<p>Thus the same functional measures integrated, weighted excess kinetic effort of the reconstruction flow relative to affine transport. This is a geometrical notion of effort, not a claim to have measured the actual energy expenditure of the physical system generating the data. It connects operationally with the motivations of logical and thermodynamic depth without being mathematically equivalent to either.</p>
+
+<p>Another result concerns the long-standing intuition that structural complexity should disappear at both extremes of perfect order and perfect randomness. The canonical functional vanishes for a point mass and for any Gaussian distribution, and is strictly positive for non-Gaussian laws under finite second moments (possibly infinite for singular laws). This establishes the endpoint-vanishing and positivity properties underlying the familiar one-humped phenomenology of complexity; it does not assert a unique peak along an arbitrary path between order and disorder.</p>
+
+<p>A highly correlated Gaussian field can therefore have substantial regularity but zero canonical excess Fisher complexity. That is not a denial of its physical organization. It specifies which component of that organization the reference already accounts for. A hierarchy of Gaussian references can separately recover covariance structure, rather than forcing one scalar to account for everything.</p>
+
+<h2 id="a-fundamental-identity-and-a-spectroscopy-of-complexity">A fundamental identity and a spectroscopy of complexity</h2>
+
+<p>The connection between Fisher information, denoising and information theory yields the following identity, central to the calculus:</p>
+
+\[\boxed{
+\mathcal{C}_F
+=\frac{1}{2}\int_0^\infty
+\big[\operatorname{mmse}_g(\gamma)
+-\operatorname{mmse}_p(\gamma)\big]\,d\gamma
+=D_{\mathrm{KL}}(p_0\|g_0).
+}\]
+
+<p>For a nonsingular distribution with finite differential entropy, the last term equals the entropy gap $h(g_0)-h(p_0)$: classical negentropy. For singular non-Gaussian distributions, the divergence can be infinite.</p>
+
+<p>At first, the reduction to negentropy might seem anticlimactic. But it clarifies what the generative construction gives us that a static divergence does not. The equality plays a role analogous to a fundamental theorem of calculus: the accumulation of a local quantity along a trajectory yields a state function.</p>
+
+<p>In GCC, the local quantity is the <em>scale-resolved complexity density</em>,</p>
+
+\[c(\gamma)=
+\frac{1}{2}\big[\operatorname{mmse}_g(\gamma)
+-\operatorname{mmse}_p(\gamma)\big]
+=\rho_g(\gamma)-\rho_p(\gamma)\geq 0.\]
+
+<p>It quantifies the denoising advantage conferred by non-Gaussian structure over the moment-matched Gaussian prior. Its integral over a finite SNR band yields the complexity resolved within that band,</p>
+
+\[\mathcal{C}_F[\gamma_1,\gamma_2]
+=\int_{\gamma_1}^{\gamma_2} c(\gamma)\,d\gamma.\]
+
+<p>On a logarithmic resolution axis the corresponding density is $\gamma c(\gamma)$, because its integral with respect to $d\log\gamma$ gives the same quantity.</p>
+
+<p>Two distributions can have equal negentropy while possessing very different profiles of structural organization. In one, the nonlinear structure may become resolvable at relatively low SNR, whereas in another it may remain hidden until much finer resolutions. The scalar cannot distinguish them; the spectra can.</p>
+
+<p>This is what I think of as <strong>complexity spectroscopy</strong>. Instead of only asking how much non-Gaussian structure a distribution contains, we can ask where in resolution space the structure resides.</p>
+
+<p>The calculus has other consequences. For data distributed on a sufficiently regular smooth manifold of intrinsic dimension $d_{\mathrm{int}}$, with full-rank ambient covariance in $\mathbb R^d$, the high-SNR complexity density behaves as</p>
+
+\[c(\gamma)\sim\frac{d-d_{\mathrm{int}}}{2\gamma}.\]
+
+<p>This gives half the manifold codimension as the asymptotic slope of band-limited cumulative complexity against log SNR. Rather than discarding divergent complexity as a mathematical pathology, the scale-resolved formulation can recover geometrical information from the manner in which it diverges.</p>
+
+<h2 id="what-the-calculus-reveals">What the calculus reveals</h2>
+
+<p>The paper establishes these results mathematically and tests the framework on synthetic distributions for which the scores or reference quantities can be evaluated by quadrature. Two examples illustrate why the three axes need to remain distinct.</p>
+
+<h3 id="resolving-structure-in-a-gaussian-mixture">Resolving structure in a Gaussian mixture</h3>
+
+<p><img src="/assets/img/papers/GCC_mixture_profiles.png" alt="Regularity and excess Fisher complexity spectra for two Gaussian mixtures, and per-sample complexity in the well-separated mixture." /></p>
+
+<p><em>Figure 1. Exact-score example: a symmetric Gaussian mixture. Left: regularity (blue) and complexity density (red) as functions of SNR, for well-separated and weakly separated mixtures. Right: a per-sample excess Fisher complexity field and the underlying density.</em></p>
+
+<p>In the first example, a symmetric mixture of two Gaussians provides a system where we can analytically characterize the competition between within-mode uncertainty and identifying which mode generated the sample.</p>
+
+<p>The weakly separated mixture, which closely resembles a single Gaussian, has substantial regularity but very little excess Fisher complexity. In the well-separated mixture, the largest scale-specific contributions to complexity occur near the resolution at which the two modes can be distinguished. The per-sample field also shows where reconstruction deviates strongly from affine transport: notably at the boundaries between modes and in the tails.</p>
+
+<p>The two panels show complementary views of the structure: at which resolution it becomes visible, and where in the data space its reconstruction involves departure from the Gaussian reference.</p>
+
+<h3 id="can-a-neural-network-recover-the-complexity-profile">Can a neural network recover the complexity profile?</h3>
+
+<p><img src="/assets/img/papers/GCC_hump_learned.png" alt="Exact and learned band-limited complexity across a standardized mode-filling family, with an empirical Gaussian noise floor." /></p>
+
+<p><em>Figure 2. A learned score network reproduces the intermediate-complexity profile obtained by quadrature. The shaded region indicates the empirical noise floor from the Gaussian control.</em></p>
+
+<p>The second example begins with a single Gaussian, moves through increasingly structured mixtures of Gaussian components, and eventually approaches another Gaussian as the number of components becomes large. All distributions are standardized to unit variance; the intermediate structure therefore cannot be explained by differences in amplitude.</p>
+
+<p>A neural network trained solely on samples using denoising score matching recovers the broad intermediate peak and follows the detailed variation of the exact complexity profile (Spearman rank correlation approximately $0.98$). At the principal peak the signal is approximately ten times the empirically calibrated noise floor, and the Gaussian control and the many-mode tail lie near that floor.</p>
+
+<p>The noise floor here measures the limitations of this particular learning and evaluation pipeline, not a universal threshold. A suboptimal denoiser leads to a downward bias in the population complexity estimate when compared to the exact Gaussian MMSE reference. Finite sampling, network capacity and the range of SNR over which the estimator is reliable therefore remain consequential.</p>
+
+<p>These are demonstrations of the mathematical and operational principles on synthetic distributions, not yet a validation on neural time series or seizure forecasting.</p>
+
+<h2 id="why-a-calculus-rather-than-another-complexity-measure">Why a calculus rather than another complexity measure?</h2>
+
+<p>A scalar measure summarizes a property. A calculus supplies operations from which additional quantities and transformations can be constructed.</p>
+
+<p>The dissolution and reconstruction arms of GCC can be composed in several ways:</p>
+
+<ul>
+  <li><strong>Band-restricted complexity:</strong> measure non-Gaussian organization within a specified range of resolutions, analogously to integrating a density over a spectral band.</li>
+  <li><strong>Round-trip transformations:</strong> partially dissolve structure, then reconstruct from that noisy observation to examine which features persist at a given noise level. A stochastic round trip does not in general return the original sample.</li>
+  <li><strong>Cross-model transport:</strong> use deterministic flow maps for two learned distributions to construct a relative transport through an approximately shared Gaussian frame; this is not the same as algorithmic conditional complexity.</li>
+  <li><strong>Reference hierarchies:</strong> partition structural contributions by changing the baseline, for example separating departures from isotropic covariance from departures from Gaussianity.</li>
+  <li><strong>Local complexity fields:</strong> assign nonnegative excess Fisher contributions to individual observations by averaging score residuals along their forward noising trajectories.</li>
+</ul>
+
+<p>The choice of observations remains essential. For a dynamical system, a distribution of instantaneous states does not generally characterize the dynamics that produced them. Time-delay embeddings, windows of trajectories or joint spatiotemporal observations can make information about those dynamics available to the generative model. Different generators can produce the same distribution in a given representation; no complexity functional of that distribution alone can distinguish them.</p>
+
+<p>This point brings us back to the original question that motivated my neural analyses and my visit to Jim Crutchfield: how can observations tell us something about the organization of the process that generated them? GCC does not replace computational mechanics, or uniquely identify an underlying generator from observations alone. Rather, it gives us a new set of operations for characterizing the organization present in the chosen observations and for testing how that organization changes across conditions.</p>
+
+<h2 id="from-physiological-complexity-to-the-foundations-of-physical-complexity">From physiological complexity to the foundations of physical complexity</h2>
+
+<p>In CxRx, I argued that latent spaces in modern learning systems should be regarded as more than convenient lower-dimensional embeddings. They are operational domains in which regularities can be extracted, compressed representations constructed, and uncertainty modeled. This viewpoint joins complexity theory and data-driven discovery without requiring an equivalence between learned representations and classical uncomputable measures.</p>
+
+<p>GCC takes a further step. Rather than assigning different complexity-theoretic objectives to separate learning algorithms, it derives coordinated diagnostics and transformations from a common family of generative operations. The explicit reference, the resolution coordinate, and the score field let us say what kind of organization is being measured, at what resolution, and relative to which model. This is important both for using AI to interrogate physical systems and for using ideas from physics and complexity theory to design learning systems.</p>
+
+<p>The implications extend well beyond the domain in which the problem began. In a high-dimensional physical system, the redistribution of complexity across resolutions might distinguish regimes that have similar integrated complexity. In neural measurements, it may reveal different aspects of the organization of activity across physiological states, cortical layers, or transitions. To make such inferences, we will have to test the framework on real data, use representations that retain the relevant dynamical relationships, and determine which structures can be reliably resolved by learning.</p>
+
+<p>When I began this journey, my quest was to quantify physiological time series. What I wanted to understand was not simply how the statistics of neural activity changed in sleep, wakefulness or pathological conditions, but what those changes in regularity and complexity could reveal about changes in the physiological generator itself.</p>
+
+<p>The first incarnation of the idea was therefore an instrument for studying a particular class of physical systems. I wanted to infer something about the reorganization of their dynamics by observing how statistical structure disappeared when progressively perturbed. The conversation in Scotland added the other direction: instead of treating the disappearance of structure as an isolated operation, ask whether its dissolution and reconstruction can be understood as complementary aspects of the same mathematical machinery. The Gaussian shadow finally gave me a principled way to specify the structure whose dissolution and reconstruction I wished to examine.</p>
+
+<p>What has emerged, more than a decade later, is substantially different from what I had originally set out to build. The question has shifted from finding a suitable measure for the output of a physiological generator to constructing a framework in which the very process of generation provides a means of quantifying structure. A generative model is no longer merely a device that reproduces the observations of a physical system; its reconstruction field becomes an instrument for studying how the organization of those observations is assembled across resolutions.</p>
+
+<p>There is an irony in all of this. In my earlier work, I was using the properties of the output to try to understand the process that produced it. In GCC, I use a learned process that produces the output to understand the properties of the output. The two scientific perspectives are not equivalent: the learned generative flow is not necessarily the physical dynamics of the system under investigation. But their interplay opens the possibility of relating structural changes in observations to changes in the physical organization that gave rise to them.</p>
+
+<p>That is the conceptual arc of this paper: from physiological time series and the quest for early signatures of catastrophic transitions, to a foundational question about what we mean by <em>physical complexity</em> and how we can make it computationally accessible.</p>
+
+<p>Sometimes the pursuit of a hard problem leads not to a solution of that particular problem, but to a reconsideration of the mathematical instruments with which we formulate and investigate it in the first place.</p>
+
+<p>And so, through this rather circuitous journey, the <strong>Generative Computational Calculus of Physical Complexity</strong> was born.</p>
+
+<hr />
+
+<p><strong>The paper:</strong> <a href="https://arxiv.org/abs/2612.27622">A Generative Computational Calculus of Physical Complexity</a> · <a href="/papers/GCC/">paper room</a><br />
+<strong>Conceptual groundwork:</strong> <a href="https://arxiv.org/abs/2505.07222">Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era</a> · <a href="/posts/pblog-CRX/">blog post</a></p>
+
+  </section>
+
+  
+  <section class="paper__section prose">
+    <h2>Cite this post</h2>
+    
+<div class="citeblock">
+  <div class="citeblock__head">
+    <span class="citeblock__label">BibTeX</span>
+    <button type="button" class="citeblock__copy" data-cite-copy>Copy</button>
+  </div>
+  <pre><code>@misc{dehghani2026GCCpost,
+  author       = {Nima Dehghani},
+  title        = {{A Generative Computational Calculus of Physical Complexity}},
+  year         = {2026},
+  howpublished = {\url{https://neurovium.science/posts/pblog-GCC/}},
+  note         = {Companion post to: A Generative Computational Calculus of Physical Complexity. arXiv (2026). arXiv:2612.27622}
+}</code></pre>
+</div>
+  </section>
+  
+
+  
+  <section class="paper__section">
+    <h2>The room this opens</h2>
+    <div class="linkbar">
+      <a href="/papers/GCC/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="20" x2="12" y2="12"/><line x1="12" y1="12" x2="21" y2="4"/><line x1="12" y1="12" x2="21" y2="12"/><line x1="12" y1="12" x2="21" y2="20"/></svg>
+        Follow this path into the Maze
+      </a>
+    </div>
+  </section>
+  
+</article>
+
+      <footer class="foot">
+  <span>© 2026 · Nima Dehghani</span>
+  <span>
+    <a href="https://compneuro.mit.edu/" target="_blank" rel="noopener">compneuro@MIT</a>
+    ·
+    <a href="https://sites.mit.edu/n3hub/" target="_blank" rel="noopener">N3HUB</a>
+  </span>
+</footer>
+
+    </main>
+  </div>
+
+  <script src="/assets/js/quotes.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
